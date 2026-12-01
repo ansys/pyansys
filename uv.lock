@@ -808,7 +808,7 @@ wheels = [
 
 [[package]]
 name = "ansys-fluent-core"
-version = "0.44.0"
+version = "0.45.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-api-fluent" },
@@ -831,9 +831,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/75/1c/f890a85f322ade04583e9c8ba83a80dd8467236fc94494e2716d32c02a74/ansys_fluent_core-0.44.0.tar.gz", hash = "sha256:ccd3eb9bb602df3bb06b78853d6feb59451814ac5ea1ab8b12000cf957d6fb09", size = 6563475, upload-time = "2026-11-11T12:47:05.243Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/39/e1/d7dc62319d723476c1e6b917eb02ad38ad9f4f7ae67cdd4fb5b7d93318fb/ansys_fluent_core-0.45.0.tar.gz", hash = "sha256:a945863e5d6ec602e548e5bb4bf0133a999d098383ddc4fb2921bbfda5f3eea1", size = 7949216, upload-time = "2026-11-27T03:29:00.438Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/48/de/83960442249a643c6ed1235353581ea9c6b530379344d3329064fbf4c9eb/ansys_fluent_core-0.44.0-py3-none-any.whl", hash = "sha256:895229990ebb49c6fab87bce71b5bfdee9001e909c171ee45f8933744e747e42", size = 6881694, upload-time = "2026-11-11T12:47:02.95Z" },
+    { url = "https://files.pythonhosted.org/packages/25/be/0e1f04391f4b2c25de7a4c0b9badfaecf2fa250804d4915470acba6611ae/ansys_fluent_core-0.45.0-py3-none-any.whl", hash = "sha256:c4b85fda6b16c93a98a9fce9eb06b54a54fddba36c621a96e7866d70498eab79", size = 8304885, upload-time = "2026-11-27T03:28:58.449Z" },
 ]
 
 [[package]]
@@ -5758,7 +5758,7 @@ requires-dist = [
     { name = "ansys-dyna-core", specifier = "==0.12.1" },
     { name = "ansys-dynamicreporting-core", specifier = "==1.0.0rc4" },
     { name = "ansys-edb-core", specifier = "==0.3.3" },
-    { name = "ansys-fluent-core", specifier = "==0.44.0" },
+    { name = "ansys-fluent-core", specifier = "==0.45.0" },
     { name = "ansys-fluent-mcp", marker = "extra == 'all'", specifier = "==0.9.0" },
     { name = "ansys-fluent-mcp", marker = "extra == 'mcp'", specifier = "==0.9.0" },
     { name = "ansys-fluent-visualization", marker = "extra == 'all'", specifier = "==0.29.0" },
