@@ -5602,7 +5602,7 @@ memory = [
 
 [[package]]
 name = "pyaedt"
-version = "1.10.0"
+version = "1.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-tools-common" },
@@ -5619,9 +5619,9 @@ dependencies = [
     { name = "tomli-w" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e4/38/4c31b3dd5876bf02b815484a06f214caa1b41ec8920e2d90fd7d76e239db/pyaedt-1.10.0.tar.gz", hash = "sha256:0eb9d202322fed3c610a3e03cc99a85714747f55c31a72c66ccd14259a8f0853", size = 28498247, upload-time = "2026-11-15T07:22:28.423Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b4/92/f3fe124181094bb0d92a1ab813b0110355f9395496f5c2bedd9ce21f47a3/pyaedt-1.11.0.tar.gz", hash = "sha256:a4b66fe3b1a224bd56abfdb0c813f09037042dcdadd4cd16e8d77830be49f212", size = 31068900, upload-time = "2026-11-27T14:16:44.656Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f7/8e/350aac70948a2820bf5cd338ba4f3926ba0fa50cee7965f17400c45f8a87/pyaedt-1.10.0-py3-none-any.whl", hash = "sha256:5f95177bae757b0107780f15641c775a0d138ee533bb2a83b2e737c7e2ba75fc", size = 8732961, upload-time = "2026-11-15T07:22:25.224Z" },
+    { url = "https://files.pythonhosted.org/packages/6e/09/fa493d9137581970c0408b42c53e8718e124282ae2213fb7203a6a22149a/pyaedt-1.11.0-py3-none-any.whl", hash = "sha256:10026d7861e19d6328bbe1ad402d6736e45d0f2c992794d3e37f977f5b5f6a72", size = 11216219, upload-time = "2026-11-27T14:16:41.254Z" },
 ]
 
 [[package]]
@@ -5806,7 +5806,7 @@ requires-dist = [
     { name = "ansys-turbogrid-core", specifier = "==0.9.4" },
     { name = "ansys-workbench-core", specifier = "==0.14.0" },
     { name = "grpcio", specifier = ">=1.71.2" },
-    { name = "pyaedt", specifier = "==1.10.0" },
+    { name = "pyaedt", specifier = "==1.11.0" },
     { name = "pyansys-tools-variableinterop", marker = "extra == 'all'", specifier = "==0.1.4" },
     { name = "pyansys-tools-variableinterop", marker = "extra == 'tools'", specifier = "==0.1.4" },
     { name = "pyedb", specifier = "==0.87.0" },
