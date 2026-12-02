@@ -254,6 +254,9 @@ html_context = {
 html_theme_options = {
     "logo": "pyansys",
     "github_url": "https://github.com/ansys/pyansys",
+    "external_links": [
+        {"name": "Developer portal", "url": "https://developer.synopsys.com/"},
+    ],
     "show_prev_next": False,
     "show_breadcrumbs": True,
     "collapse_navigation": True,
