@@ -107,6 +107,7 @@ html_js_files = [
     "landing-page/js/blogs.js",
     "landing-page/js/testimonials.js",
     "js/blog_sidebar.js",
+    "js/external_links.js",
 ]
 
 metadata = Path(__file__).parent.parent.parent / "projects.yaml"
