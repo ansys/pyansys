@@ -1392,7 +1392,7 @@ wheels = [
 
 [[package]]
 name = "ansys-sam-sysml2"
-version = "0.4.1"
+version = "0.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -1401,9 +1401,9 @@ dependencies = [
     { name = "requests" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8d/1b/7fafd00a4a663f74ab55a7d19991f4654c6f797f9f45e9aa38f30510448b/ansys_sam_sysml2-0.4.1.tar.gz", hash = "sha256:a27b540a6ec8f4a0f7bbbc62aa21df447952e2b3aa71ff67bfd15d4d7623df18", size = 94644, upload-time = "2026-10-12T16:29:44.21Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/12/0a/d7e3bac2e70008ae4b0dacdbb9cd7db3e6b2230c5edb6f99822c7814fef7/ansys_sam_sysml2-0.4.2.tar.gz", hash = "sha256:eab676b74bb934dce624ab1e4c7119d30684780236a2bd597395cba6616a6bfe", size = 94927, upload-time = "2026-11-26T16:08:31.713Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/f8/b3606177ac72b7fbdd06b0e18d1fb3a33ee6c9b14b6349524e0dcd7a2da1/ansys_sam_sysml2-0.4.1-py3-none-any.whl", hash = "sha256:9c42634bb1cdef96b99310c50488525c66b1c4ae96a5bca3fa14dbefa2d1c14d", size = 354914, upload-time = "2026-10-12T16:29:42.815Z" },
+    { url = "https://files.pythonhosted.org/packages/66/49/83e463bad796449dfe984871d456e43e31c3bd2ab8dbc2f0d7d031d7bd14/ansys_sam_sysml2-0.4.2-py3-none-any.whl", hash = "sha256:6d88572022695c718a3d7fdc37779085b65ac774dd5db669a61404f2fa108417", size = 355206, upload-time = "2026-11-26T16:08:30.213Z" },
 ]
 
 [[package]]
@@ -5788,7 +5788,7 @@ requires-dist = [
     { name = "ansys-pyensight-core", specifier = "==0.12.2" },
     { name = "ansys-result-explorer-core", specifier = "==0.1.2" },
     { name = "ansys-rocky-core", specifier = "==0.6.2" },
-    { name = "ansys-sam-sysml2", specifier = "==0.4.1" },
+    { name = "ansys-sam-sysml2", specifier = "==0.4.2" },
     { name = "ansys-sherlock-core", specifier = "==2.1.9" },
     { name = "ansys-simai-core", specifier = "==0.4.9" },
     { name = "ansys-sound-core", specifier = "==0.4.0" },
