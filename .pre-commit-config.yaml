@@ -35,7 +35,7 @@ repos:
     - id: check-github-workflows
 
 - repo: https://github.com/ansys/pre-commit-hooks
-  rev: 5e97ca56e2fd5940a745fcba5b1fa6569198267f  # frozen: v0.8.3
+  rev: 5040e1fffc2867225e12b55a15e11d207663f1a6  # frozen: v0.8.4
   hooks:
   - id: add-license-headers
     args:

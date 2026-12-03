@@ -107,6 +107,7 @@ html_js_files = [
     "landing-page/js/blogs.js",
     "landing-page/js/testimonials.js",
     "js/blog_sidebar.js",
+    "js/external_links.js",
 ]
 
 metadata = Path(__file__).parent.parent.parent / "projects.yaml"
@@ -254,6 +255,9 @@ html_context = {
 html_theme_options = {
     "logo": "pyansys",
     "github_url": "https://github.com/ansys/pyansys",
+    "external_links": [
+        {"name": "Developer portal", "url": "https://developer.synopsys.com/"},
+    ],
     "show_prev_next": False,
     "show_breadcrumbs": True,
     "collapse_navigation": True,
