@@ -18,7 +18,7 @@
           <a href="projects.html" class="btn btn-custom">Explore projects</a>
           <a href="blog.html" class="btn btn-custom">Latest news</a>
           <a href="mailto:pyansys.core@ansys.com" class="btn btn-custom">Contact us</a>
-          <a href="https://developer.synopsys.com/" class="btn btn-custom">Developer portal</a>
+          <a href="https://developer.synopsys.com/" class="btn btn-custom" target="_blank" rel="noopener noreferrer">Developer portal</a>
         </div>
       </div>
     </div>
