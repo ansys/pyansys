@@ -838,7 +838,7 @@ wheels = [
 
 [[package]]
 name = "ansys-fluent-mcp"
-version = "0.9.0"
+version = "0.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-common-mcp" },
@@ -846,9 +846,9 @@ dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/43/da/f20e3064331828a4a7c65bf972c29427543e94f5e732aa58dfbe57e9f53a/ansys_fluent_mcp-0.9.0.tar.gz", hash = "sha256:8feee6f5257946741d77d2419439d5c8a29ce91df01305f5b515469eebc55697", size = 1000970, upload-time = "2026-11-17T07:57:14.192Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/ae/0d8a37845920b9930514be1377b736a47c804312e5862873b45dc04def2f/ansys_fluent_mcp-0.10.0.tar.gz", hash = "sha256:817151ffdec3b86f51eb1cdaf94c89fce82ebb3976e3b2d7260e411780af8ff3", size = 1001777, upload-time = "2026-11-25T07:46:49.448Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b7/2c/38c84676cc0e9af91dc57a75703de20017f347694a6815bc1b1df50e3c7a/ansys_fluent_mcp-0.9.0-py3-none-any.whl", hash = "sha256:f1e8536d7d3a4f6d5074324d452a74380775158601ada8bf2dbc14bd4177e2e5", size = 956492, upload-time = "2026-11-17T07:57:12.679Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/ad/ec231dc588722b0c90d9223d8b6d098515c338c9b1aaf04173b808cfe595/ansys_fluent_mcp-0.10.0-py3-none-any.whl", hash = "sha256:27f19d221b2593482d7d4b73a47cb306da9bb860e259c6f02ad53fda08d9d6d6", size = 957031, upload-time = "2026-11-25T07:46:47.875Z" },
 ]
 
 [[package]]
@@ -5759,8 +5759,8 @@ requires-dist = [
     { name = "ansys-dynamicreporting-core", specifier = "==1.0.0rc4" },
     { name = "ansys-edb-core", specifier = "==0.3.3" },
     { name = "ansys-fluent-core", specifier = "==0.45.0" },
-    { name = "ansys-fluent-mcp", marker = "extra == 'all'", specifier = "==0.9.0" },
-    { name = "ansys-fluent-mcp", marker = "extra == 'mcp'", specifier = "==0.9.0" },
+    { name = "ansys-fluent-mcp", marker = "extra == 'all'", specifier = "==0.10.0" },
+    { name = "ansys-fluent-mcp", marker = "extra == 'mcp'", specifier = "==0.10.0" },
     { name = "ansys-fluent-visualization", marker = "extra == 'all'", specifier = "==0.29.0" },
     { name = "ansys-fluent-visualization", marker = "extra == 'fluent-all'", specifier = "==0.29.0" },
     { name = "ansys-geometry-core", specifier = "==0.18.4" },
