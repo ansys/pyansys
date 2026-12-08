@@ -1594,21 +1594,21 @@ wheels = [
 
 [[package]]
 name = "ansys-turbogrid-api"
-version = "0.10.1"
+version = "0.11.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-platform-instancemanagement" },
     { name = "pyvista" },
     { name = "toml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/db/b4/0e59c6a8d0a7b35c588b0cd3b5176fbee90e2eb44188b01431bd9661e3c0/ansys_turbogrid_api-0.10.1.tar.gz", hash = "sha256:f33fdcf11f898c4e2c911b32435fa3118d40632a0f4d348f54c494a150db7f94", size = 33668, upload-time = "2026-07-22T18:51:46.334Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2f/1e/dbeb5697ba806f98c3cda784a29839f0fc4fd84b7201f0460e4e5cd33a63/ansys_turbogrid_api-0.11.1.tar.gz", hash = "sha256:324f8ba5cafd6f33dc9df98cadd899d9b7597886766d2e7f3516102c10578b34", size = 33675, upload-time = "2026-12-01T21:35:08.532Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7e/71/331731e6af7a7e0d0a6b4af74f980ec30321f447a9ca39bfea1769fd2eaf/ansys_turbogrid_api-0.10.1-py3-none-any.whl", hash = "sha256:db8c32b77886e5b4b6c0cffd985b61d9896b3c497bbfa96bb15cfe720032b855", size = 53830, upload-time = "2026-07-22T18:51:44.489Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/eb/6ec10a6b1edeffcf628fb9ffb2cdfd57d9e7f8c47859ab1e8d8f3c9dfb2b/ansys_turbogrid_api-0.11.1-py3-none-any.whl", hash = "sha256:596ae9c8d2255171cc9084300aaf138399293b15e3796415a6a82645c054eb34", size = 53834, upload-time = "2026-12-01T21:35:07.172Z" },
 ]
 
 [[package]]
 name = "ansys-turbogrid-core"
-version = "0.9.4"
+version = "0.9.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-turbogrid-api" },
@@ -1618,9 +1618,9 @@ dependencies = [
     { name = "matplotlib" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bd/d5/38ba01104c7caf784201f47234b3fa867b118a378e66cc539d07ffcb0641/ansys_turbogrid_core-0.9.4.tar.gz", hash = "sha256:a85c926311d1cbf34b0aeab39c86915802b721907ce4ecc6e14c0bbe344b1d6d", size = 37684, upload-time = "2026-07-30T18:08:52.222Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d1/07/1a0b4a0f36a6751caa83c37c5b3eee40692e2ac78715a0e64d57fbb506b9/ansys_turbogrid_core-0.9.7.tar.gz", hash = "sha256:f17c037d33aaae93dc0ad61b03cd2bac6f0104497a1635c9fd8e9367ea536be6", size = 38103, upload-time = "2026-12-03T21:58:17.951Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/49/6e/0d7bc3fb9a9b9eabc05179c3278b0f252a0c4c70996e60797a8bbbe68a2b/ansys_turbogrid_core-0.9.4-py3-none-any.whl", hash = "sha256:4547f180f1c3be9a829ac73041c4750ac48087d81123bacc67ef7f7ff05734d0", size = 48423, upload-time = "2026-07-30T18:08:50.85Z" },
+    { url = "https://files.pythonhosted.org/packages/00/82/a1a3cc5d768a2fb4fa243886d86c40ec8b58d7c81b64f76e7967ae26ae95/ansys_turbogrid_core-0.9.7-py3-none-any.whl", hash = "sha256:2fce176d0c8debfb45884a4f72bb8e33cc6ca67f1bb85a09f012f24ec593560c", size = 48893, upload-time = "2026-12-03T21:58:16.703Z" },
 ]
 
 [[package]]
@@ -5804,7 +5804,7 @@ requires-dist = [
     { name = "ansys-tools-protoc-helper", marker = "extra == 'tools'", specifier = "==0.7.0" },
     { name = "ansys-tools-visualization-interface", marker = "extra == 'all'", specifier = "==0.14.1" },
     { name = "ansys-tools-visualization-interface", marker = "extra == 'tools'", specifier = "==0.14.1" },
-    { name = "ansys-turbogrid-core", specifier = "==0.9.4" },
+    { name = "ansys-turbogrid-core", specifier = "==0.9.7" },
     { name = "ansys-workbench-core", specifier = "==0.14.0" },
     { name = "grpcio", specifier = ">=1.71.2" },
     { name = "pyaedt", specifier = "==1.11.0" },
