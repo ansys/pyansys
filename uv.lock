@@ -1223,19 +1223,20 @@ wheels = [
 
 [[package]]
 name = "ansys-meshing-prime"
-version = "0.10.5"
+version = "0.11.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-api-meshing-prime" },
+    { name = "ansys-tools-common" },
     { name = "appdirs" },
     { name = "docker" },
     { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.13.*'" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.14'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/35/06/796ea6f3ef31ac1f3497234436f104667bd196e887c95c5584cd40d2baaf/ansys_meshing_prime-0.10.5.tar.gz", hash = "sha256:f3168c08a41331ab08d4fcea731de08d8770696e90fe185cad39aa055ee657af", size = 433328, upload-time = "2026-10-12T11:03:28.14Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/5a/ad/f73916d6f9d21c65cc35268d14714439d83ba87304233abc8f49c61158ba/ansys_meshing_prime-0.11.1.tar.gz", hash = "sha256:c419fdc10e379db96568028f49121b344ad6efd878e2e16c3e666175e640c5c9", size = 553100, upload-time = "2026-12-03T07:37:57.863Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/75/1b/c1ff9643ef756d5a19bf4de94046cefcb8e944ce00b0566c2c7960c6f904/ansys_meshing_prime-0.10.5-py3-none-any.whl", hash = "sha256:46becd3b0e8a70c1128d6a6cbf264c76ff5c6ecef7fd75397ac09b5c5a4be2d9", size = 593093, upload-time = "2026-10-12T11:03:26.214Z" },
+    { url = "https://files.pythonhosted.org/packages/7d/fe/106847658f1ac5e74a63162589473ddb8e67ec16e95fa594598e2f279874/ansys_meshing_prime-0.11.1-py3-none-any.whl", hash = "sha256:0eccc5379fadbe8d60da67e7aa5fe2284c07bb124d578d52ea3259abc541d9f6", size = 715923, upload-time = "2026-12-03T07:37:55.25Z" },
 ]
 
 [[package]]
@@ -5780,7 +5781,7 @@ requires-dist = [
     { name = "ansys-mechanical-core", specifier = "==0.13.5" },
     { name = "ansys-mechanical-mcp", marker = "extra == 'all'", specifier = "==0.3.1" },
     { name = "ansys-mechanical-mcp", marker = "extra == 'mcp'", specifier = "==0.3.1" },
-    { name = "ansys-meshing-prime", specifier = "==0.10.5" },
+    { name = "ansys-meshing-prime", specifier = "==0.11.1" },
     { name = "ansys-modelcenter-workflow", specifier = "==0.1.4" },
     { name = "ansys-motorcad-core", specifier = "==0.9.0" },
     { name = "ansys-optislang-core", specifier = "==1.7.0" },
