@@ -28,7 +28,7 @@ dependencies = [
     "ansys-acp-core==0.4.1",
     "ansys-additive-core==0.21.0",
     "ansys-chemkin-core==0.3.0",
-    "ansys-cfx-core==0.4.0",
+    "ansys-cfx-core==0.5.0",
     "ansys-conceptev-core==0.12.1",
     "ansys-dpf-composites==0.8.0",
     "ansys-dpf-core==0.16.3",
@@ -36,17 +36,17 @@ dependencies = [
     "ansys-dyna-core==0.12.1",
     "ansys-dynamicreporting-core==1.0.0rc4",
     "ansys-edb-core==0.3.3",
-    "ansys-fluent-core==0.45.0",
+    "ansys-fluent-core==0.45.1",
     "ansys-geometry-core==0.18.4",
     "ansys-hps-client==0.13.0",
-    "ansys-hps-data-transfer-client==0.5.0",
+    "ansys-hps-data-transfer-client==0.5.1",
     "ansys-lumerical-core==0.4.0",
     "ansys-mapdl-core==0.74.1",
     "ansys-math-core==0.2.5",
     "ansys-mechanical-core==0.13.5",
     "ansys-meshing-prime==0.11.1",
     "ansys-modelcenter-workflow==0.1.4",
-    "ansys-motorcad-core==0.9.0",
+    "ansys-motorcad-core==0.9.1",
     "ansys-optislang-core==1.7.0",
     "ansys-platform-instancemanagement==1.2.0",
     "ansys-pyensight-core==0.12.2",
@@ -58,7 +58,7 @@ dependencies = [
     "ansys-sound-core==0.4.0",
     "ansys-speos-core==0.10.0",
     "ansys-stk==0.3.0",
-    "ansys-systemcoupling-core==0.13.0",
+    "ansys-systemcoupling-core==0.13.1",
     "ansys-turbogrid-core==0.9.7",
     "ansys-workbench-core==0.14.0",
     "pyaedt==1.11.0",
@@ -69,19 +69,19 @@ dependencies = [
 
 [project.optional-dependencies]
 mapdl-all = ["ansys-mapdl-reader==0.56.0"]
-fluent-all = ["ansys-fluent-visualization==0.29.0"]
+fluent-all = ["ansys-fluent-visualization==0.30.0"]
 tools = [
     "ansys-materials-manager==0.4.0",
     "ansys-tools-common==0.5.4",
     "ansys-tools-filetransfer==0.2.2",
     "ansys-tools-protoc-helper==0.7.0",
-    "ansys-tools-visualization-interface==0.14.1",
+    "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
 ]
 mcp = [
     "ansys-mapdl-mcp==0.3.2",
     "ansys-lumerical-mcp==0.1.0",
-    "ansys-fluent-mcp==0.10.0",
+    "ansys-fluent-mcp==0.11.0",
     "ansys-mechanical-mcp==0.3.1",
     "ansys-aedt-mcp==0.5.0",
     "ansys-cfx-mcp==0.2.0",
@@ -90,18 +90,18 @@ all = [
     # MAPDL - ALL
     "ansys-mapdl-reader==0.56.0",
     # FLUENT - ALL
-    "ansys-fluent-visualization==0.29.0",
+    "ansys-fluent-visualization==0.30.0",
     # TOOLS
     "ansys-materials-manager==0.4.0",
     "ansys-tools-common==0.5.4",
     "ansys-tools-filetransfer==0.2.2",
     "ansys-tools-protoc-helper==0.7.0",
-    "ansys-tools-visualization-interface==0.14.1",
+    "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
     # MCP
     "ansys-mapdl-mcp==0.3.2",
     "ansys-lumerical-mcp==0.1.0",
-    "ansys-fluent-mcp==0.10.0",
+    "ansys-fluent-mcp==0.11.0",
     "ansys-mechanical-mcp==0.3.1",
     "ansys-aedt-mcp==0.5.0",
     "ansys-cfx-mcp==0.2.0",
