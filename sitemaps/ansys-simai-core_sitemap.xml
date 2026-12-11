@@ -3,7 +3,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://simai.docs.pyansys.com/</loc>
-    <lastmod>2026-12-04T13:04:10+00:00</lastmod>
+    <lastmod>2026-12-10T16:47:43+00:00</lastmod>
   </url>
   <url>
     <loc>https://simai.docs.pyansys.com/version/stable/user_guide/optimization_guide/configure_npo.html</loc>
@@ -84,19 +84,19 @@
     <loc>https://simai.docs.pyansys.com/version/stable/_examples/index.html</loc>
   </url>
   <url>
-    <loc>https://simai.docs.pyansys.com/version/stable/_examples/02_generative_design_ex/00-create_project_upload_data.html</loc>
-  </url>
-  <url>
     <loc>https://simai.docs.pyansys.com/version/stable/_examples/02_generative_design_ex/03-interpolate_geometries.html</loc>
   </url>
   <url>
     <loc>https://simai.docs.pyansys.com/version/stable/_examples/02_generative_design_ex/index.html</loc>
   </url>
   <url>
-    <loc>https://simai.docs.pyansys.com/version/stable/_examples/02_generative_design_ex/01-build_model.html</loc>
+    <loc>https://simai.docs.pyansys.com/version/stable/_examples/02_generative_design_ex/01-build_geomai_model.html</loc>
   </url>
   <url>
     <loc>https://simai.docs.pyansys.com/version/stable/_examples/02_generative_design_ex/02-generate_random_geometries.html</loc>
+  </url>
+  <url>
+    <loc>https://simai.docs.pyansys.com/version/stable/_examples/02_generative_design_ex/00-create_geomai_project_upload_data.html</loc>
   </url>
   <url>
     <loc>https://simai.docs.pyansys.com/version/stable/_examples/02_generative_design_ex/sg_execution_times.html</loc>
