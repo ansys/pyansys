@@ -83,7 +83,7 @@ mcp = [
     "ansys-lumerical-mcp==0.1.0",
     "ansys-fluent-mcp==0.11.0",
     "ansys-mechanical-mcp==0.3.1",
-    "ansys-aedt-mcp==0.5.0",
+    "ansys-aedt-mcp==0.6.1",
     "ansys-cfx-mcp==0.2.0",
 ]
 all = [
@@ -103,7 +103,7 @@ all = [
     "ansys-lumerical-mcp==0.1.0",
     "ansys-fluent-mcp==0.11.0",
     "ansys-mechanical-mcp==0.3.1",
-    "ansys-aedt-mcp==0.5.0",
+    "ansys-aedt-mcp==0.6.1",
     "ansys-cfx-mcp==0.2.0",
 ]
 
