@@ -348,16 +348,16 @@ wheels = [
 
 [[package]]
 name = "ansys-api-discovery"
-version = "1.2.19"
+version = "1.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-api-geometry" },
     { name = "grpcio" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/97/77/4fccd9817929ad4c26791c6becb55fbd75dbbf0ef98bb7fd5b5550749b0a/ansys_api_discovery-1.2.19.tar.gz", hash = "sha256:dc91e8e26e463c3b2df19d5902092cd183cc02cb8f1f2e29884c592e783dee40", size = 100319, upload-time = "2026-10-15T14:39:41.728Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c9/9d/f8b4ba32ec14efbd5e98ccc563ca6f82a22b0915b81d2ec73b0d2d13e864/ansys_api_discovery-1.3.0.tar.gz", hash = "sha256:759a0400d8526be98dad068eb1ac54cecff0ce8f802d0b0a29ab2120f48c2f9a", size = 102029, upload-time = "2026-12-17T07:51:29.79Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/50/bc/5935f1af04d4d9ec2b08cc69eb23b4214cf590bc185888a9125829b30d47/ansys_api_discovery-1.2.19-py3-none-any.whl", hash = "sha256:696eda8caa69459caa8e96f9b185a31325247ff709e27ea3a8017c2bd2c7ffaf", size = 1394454, upload-time = "2026-10-15T14:39:39.948Z" },
+    { url = "https://files.pythonhosted.org/packages/51/7d/b8b40aefe1be5ffc0884092338bc0ea62face7ecc1fcb6b4913e63296614/ansys_api_discovery-1.3.0-py3-none-any.whl", hash = "sha256:5c01fddfc946643e977c5a4e97679581067f6da8fc473eb8f850e5b9d3c3e292", size = 1410799, upload-time = "2026-12-17T07:51:28.357Z" },
 ]
 
 [[package]]
@@ -850,7 +850,7 @@ wheels = [
 
 [[package]]
 name = "ansys-geometry-core"
-version = "0.18.4"
+version = "0.18.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-api-discovery" },
@@ -873,9 +873,9 @@ dependencies = [
     { name = "six" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/53/6d/f9fc2af894be7d3dda43aa93cf547138d26f052d82cb80a1d903b816d80b/ansys_geometry_core-0.18.4.tar.gz", hash = "sha256:f52cb004e210e7ac2458aa6adac1676edee325db4f67f4de4b563b7287583deb", size = 23442533, upload-time = "2026-11-05T21:16:36.936Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4c/eb/87746a99a39087700ca0921ed377e5d5ff9071afaa512b504fd42c642f26/ansys_geometry_core-0.18.5.tar.gz", hash = "sha256:4531db0941aacd3213d2e1e9153e9a8fdc643bca68afaf4ebfdffdcad08a43e3", size = 23751173, upload-time = "2026-12-17T09:51:44.923Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/63/7b/9094568a9c305094b9516928a7d8628fc7b6b7b65477cceb71e1c84ef8b1/ansys_geometry_core-0.18.4-py3-none-any.whl", hash = "sha256:d5768a47415f42715b715fff9828d6dd304c3792f8a2ae47350051ed5e9a5455", size = 611742, upload-time = "2026-11-05T21:16:34.962Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/08/ff93a31003208326f60969c44d4429f4e5a9eea3a881de78db6c5c3e6aba/ansys_geometry_core-0.18.5-py3-none-any.whl", hash = "sha256:79e51bd3b3f5f26642385066fe0e976af32e3ed0441fbe69f42c938a317995ca", size = 612780, upload-time = "2026-12-17T09:51:42.651Z" },
 ]
 
 [[package]]
@@ -1485,11 +1485,11 @@ wheels = [
 
 [[package]]
 name = "ansys-stk"
-version = "0.3.0"
+version = "0.3.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/43/4d/8c97b61b55acdb38780d14f07b4e03f34a02e1c42221160c9466f1d353fb/ansys_stk-0.3.0.tar.gz", hash = "sha256:69021ce112a78c1fe70f2c84f4fb362b9165bda509185ef57ba5378d286a52d2", size = 1945787, upload-time = "2026-04-19T12:39:45.94Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/62/1e6aef994785ffa4a1108beb38cc652ecaa1d7afff9f0d4599741e9c42f7/ansys_stk-0.3.1.tar.gz", hash = "sha256:5a25f96077f33e0b51b1c04a993ee48861a410450b2fb36596e7211b8e4cf833", size = 1947309, upload-time = "2026-12-16T14:30:22.301Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e7/f3/700a4a4e6fa9bc91b7e259e8cfd9e790866f8a9a470b640b6b4d50fc5d69/ansys_stk-0.3.0-py3-none-any.whl", hash = "sha256:6fc7153f3b05e71960724efd4a4c49469cc18e6d5e220c1ec2ddc352ed91d52a", size = 2048529, upload-time = "2026-04-19T12:39:43.614Z" },
+    { url = "https://files.pythonhosted.org/packages/95/66/28db99ed025c347ffbdfcb24a9ef725cf2b7a7d1da20b3fc77474c7e425e/ansys_stk-0.3.1-py3-none-any.whl", hash = "sha256:4c12f06a757002ae447f6ba9ea095f32c2943eb5c67da31f2f3918f56cd1e58f", size = 2049891, upload-time = "2026-12-16T14:30:20.383Z" },
 ]
 
 [[package]]
@@ -1619,18 +1619,17 @@ wheels = [
 
 [[package]]
 name = "ansys-workbench-core"
-version = "0.14.0"
+version = "0.15.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-api-workbench" },
-    { name = "ansys-platform-instancemanagement" },
     { name = "ansys-tools-common" },
     { name = "tqdm" },
     { name = "wmi", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5d/f1/0eafc38269edc0976018b5f8cdb6b211562bd3eb088a9fe160c35a7afc71/ansys_workbench_core-0.14.0.tar.gz", hash = "sha256:b15909bcce48bb24702e86d7c57ae64bec362ad5746720ef91e575ca1e4d44e2", size = 16889, upload-time = "2026-05-07T06:24:53.847Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e4/10/ff6a662b021063ac409a6d5f4000abd6fc28df2795bd04e90d6ea075db21/ansys_workbench_core-0.15.0.tar.gz", hash = "sha256:c2406cad96b6bf50166fd790e39c500904a34069e6e2fab8c809049a63f9516e", size = 17487, upload-time = "2026-12-16T22:05:53.606Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/25/b4/6aa92cdd259f2841f2d5ec601b08789632a90ab2da663c38d6f1f4a08371/ansys_workbench_core-0.14.0-py3-none-any.whl", hash = "sha256:c9827f33eb24bb08290c77e493ef467a5ccb9f57ad783f2f2c12794699305469", size = 19885, upload-time = "2026-05-07T06:24:52.581Z" },
+    { url = "https://files.pythonhosted.org/packages/04/20/052d5f48811c2f4b1e9b584ede88d6a6125bcb319b71f61df138948c0b25/ansys_workbench_core-0.15.0-py3-none-any.whl", hash = "sha256:c005fbaf704b48cebaa824d2c2a0fb1521f125d412138d98b78010cbb8557040", size = 19500, upload-time = "2026-12-16T22:05:52.265Z" },
 ]
 
 [[package]]
@@ -4076,14 +4075,14 @@ wheels = [
 
 [[package]]
 name = "markdown-it-py"
-version = "4.3.0"
+version = "4.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mdurl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/16/fc/cee2c45553c9a9bf77d8b0c391560c556d7ed756b1f0bb35eb5d48db09ea/markdown_it_py-4.3.0.tar.gz", hash = "sha256:91a58fa5b72c71a40cf7177250fd767480d7a2bb3ac426ccfb76fb90305fdaaa", size = 242701, upload-time = "2026-11-10T16:18:30.467Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d6/42/7307c420a8571c10f5a10ecc9f5cccbb433093f4ba69e03f32efb09e05e6/markdown_it_py-4.4.0.tar.gz", hash = "sha256:fd3818d620986c906b06e15cd8d2013a55fe58c948ce1fe6f2ebf926145a0503", size = 266697, upload-time = "2026-12-16T14:30:19.294Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c9/31/5f0ac2f1a1c67423c995c731a11cd4ad05d081a2be969d74f868bdb9cc70/markdown_it_py-4.3.0-py3-none-any.whl", hash = "sha256:7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa", size = 96951, upload-time = "2026-11-10T16:18:28.975Z" },
+    { url = "https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl", hash = "sha256:54aabf22be5c222fb6267aa11bed4c616658c7cee1ba0dc9bd87a1e3258395ad", size = 100181, upload-time = "2026-12-16T14:30:17.97Z" },
 ]
 
 [[package]]
@@ -4982,14 +4981,14 @@ wheels = [
 
 [[package]]
 name = "opentelemetry-api"
-version = "1.46.1"
+version = "1.46.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7d/b0/99de1d44362c8cafb4ea383f28274fd5af2c06ca538983c912e1f9a6ec67/opentelemetry_api-1.46.1.tar.gz", hash = "sha256:070965952c8c5c5fe4784b19c1a413aaa9d4f9e0651bc3cbac4aa8a74888acd9", size = 85301, upload-time = "2026-12-04T21:26:03.53Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/34/4c10355ecd42186c1b6585ec1bb8515e7ea2b62aa271664feb60f723e9e1/opentelemetry_api-1.46.2.tar.gz", hash = "sha256:8d740299afccbd592fce4e3b37cb48f5f4719ed1ace5415b6e5db9654725ad16", size = 86882, upload-time = "2026-12-17T10:11:16.518Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f1/f0/20152aa78eaed1f3546b5ab5694084370244c562f930f74c4ad8a31170dd/opentelemetry_api-1.46.1-py3-none-any.whl", hash = "sha256:d1250d198381c8e55dc42239e073a9c413cd4149281419971ab766f9e8e2e4b5", size = 65371, upload-time = "2026-12-04T21:25:41.64Z" },
+    { url = "https://files.pythonhosted.org/packages/df/7a/5fb1f2575720f2eede57a24fa0b30a44b12e38d3ca1ca1268a4df2b6475b/opentelemetry_api-1.46.2-py3-none-any.whl", hash = "sha256:fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e", size = 66146, upload-time = "2026-12-17T10:10:55.957Z" },
 ]
 
 [[package]]
@@ -5813,7 +5812,7 @@ requires-dist = [
     { name = "ansys-fluent-mcp", marker = "extra == 'mcp'", specifier = "==0.11.0" },
     { name = "ansys-fluent-visualization", marker = "extra == 'all'", specifier = "==0.30.0" },
     { name = "ansys-fluent-visualization", marker = "extra == 'fluent-all'", specifier = "==0.30.0" },
-    { name = "ansys-geometry-core", specifier = "==0.18.4" },
+    { name = "ansys-geometry-core", specifier = "==0.18.5" },
     { name = "ansys-hps-client", specifier = "==0.13.0" },
     { name = "ansys-hps-data-transfer-client", specifier = "==0.5.1" },
     { name = "ansys-lumerical-core", specifier = "==0.5.0" },
@@ -5843,7 +5842,7 @@ requires-dist = [
     { name = "ansys-simai-core", specifier = "==0.5.0" },
     { name = "ansys-sound-core", specifier = "==0.4.0" },
     { name = "ansys-speos-core", specifier = "==0.10.0" },
-    { name = "ansys-stk", specifier = "==0.3.0" },
+    { name = "ansys-stk", specifier = "==0.3.1" },
     { name = "ansys-systemcoupling-core", specifier = "==0.13.1" },
     { name = "ansys-tools-common", marker = "extra == 'all'", specifier = "==0.5.4" },
     { name = "ansys-tools-common", marker = "extra == 'tools'", specifier = "==0.5.4" },
@@ -5854,7 +5853,7 @@ requires-dist = [
     { name = "ansys-tools-visualization-interface", marker = "extra == 'all'", specifier = "==0.14.2" },
     { name = "ansys-tools-visualization-interface", marker = "extra == 'tools'", specifier = "==0.14.2" },
     { name = "ansys-turbogrid-core", specifier = "==0.9.7" },
-    { name = "ansys-workbench-core", specifier = "==0.14.0" },
+    { name = "ansys-workbench-core", specifier = "==0.15.0" },
     { name = "grpcio", specifier = ">=1.71.2" },
     { name = "pyaedt", specifier = "==1.11.0" },
     { name = "pyansys-tools-variableinterop", marker = "extra == 'all'", specifier = "==0.1.4" },
@@ -6397,11 +6396,11 @@ wheels = [
 
 [[package]]
 name = "python-multipart"
-version = "0.0.34"
+version = "0.0.36"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/7e/c0/c753d487a83d873f6946cee6cbc26cea3fe59a476ad0de99a14938a2fbd8/python_multipart-0.0.34.tar.gz", hash = "sha256:b998ae90ca6e1e363261ce2e0e230281b8af53867b757970abd69ee9edcd843a", size = 52456, upload-time = "2026-11-16T10:40:38.261Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a1/e5/e7515a770824d83f30ac7cc805b22dc9b9967d3e79b24c37c4beb1184f68/python_multipart-0.0.36.tar.gz", hash = "sha256:3468d7e9f2d72ccd7d649b99318df3253de0b4c67f2a6db83fd5f40a01d63dcd", size = 54681, upload-time = "2026-12-17T11:27:31.511Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f5/0e/090c52b122d8ec5fa37942c1410fea9cf04ce98bca0c84dde7f0aa11594d/python_multipart-0.0.34-py3-none-any.whl", hash = "sha256:ebacd224bd686eee2f9aa1066a657affe07435a185834e05e5235e2e59173e91", size = 32585, upload-time = "2026-11-16T10:40:37.119Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/a2/d2348b0d28c7aa56c453e2d0d2594f2e6e2628c255ea15b5ff36e4ba712f/python_multipart-0.0.36-py3-none-any.whl", hash = "sha256:e6d7a974551954caacf5ac128d33f7908a36c75e703eeb532a2a65184ed17e80", size = 33000, upload-time = "2026-12-17T11:27:30.246Z" },
 ]
 
 [[package]]
@@ -7102,11 +7101,11 @@ wheels = [
 
 [[package]]
 name = "semver"
-version = "3.2.1"
+version = "3.2.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/1c/4c/2a055b8b795e8df3c21f72a2a2ba0fb5e3b740d70d271add8738f1c67036/semver-3.2.1.tar.gz", hash = "sha256:0758c6e930eaa92d1fa6522cdfaed9f1d7d960e969e690a9438bbcf87fbe8cde", size = 298720, upload-time = "2026-12-06T07:29:12.889Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bd/06/bef2db55012e56fc92c0fa9dd29feb5f2af4936a0e171c54d30949ff47ce/semver-3.2.2.tar.gz", hash = "sha256:ac792a1e542488942e6f13c86a5357c32aa2563a7c5f40b05fd5ff6ef6049dc1", size = 294429, upload-time = "2026-12-16T14:05:55.538Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3f/13/2c23d0ff6afa5e70478bf372a5e2e6289aafb45d9719c4bdaaf5763d25c1/semver-3.2.1-py3-none-any.whl", hash = "sha256:51f2a9e3d7104549ee62a6e8951a9bcec81d4b9b99b4525b268ce2d42f137278", size = 20346, upload-time = "2026-12-06T07:29:11.247Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/35/c8d60280dd7da801808b151cb31ed01a5058f835582ea097dedc51ef92c2/semver-3.2.2-py3-none-any.whl", hash = "sha256:7ae23e812c4c274ddc842d5a4283b24d0da11418c2957ffb0c29220c4c36012c", size = 20355, upload-time = "2026-12-16T14:05:54.107Z" },
 ]
 
 [[package]]
@@ -8029,20 +8028,20 @@ wheels = [
 
 [[package]]
 name = "types-protobuf"
-version = "7.35.1.20261215"
+version = "7.36.2.20261217"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/59/6a/a7988a5f0040637ff9f69492135c054eb7a471a0d1ee5c4d6e339dcbf7d2/types_protobuf-7.35.1.20261215.tar.gz", hash = "sha256:7422df45fad6c1d1a96cec5ac9bdade7fe66c3f8a568aae1aa77bd64cf0fd3fd", size = 69964, upload-time = "2026-12-15T20:56:26.145Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7d/3a/4d17961782548f432c6f8f9eef28bbf3bd9699514ffa2e4d47a78fb6c574/types_protobuf-7.36.2.20261217.tar.gz", hash = "sha256:efd345096e2e72d18b8424e7b30adeda90a5aca988f7cc935d846d59107f610b", size = 72296, upload-time = "2026-12-17T07:52:01.237Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a1/b2/b802066cdd8e9c03d051bc2b8d0d3846227cf8f6f1bede41a531ccf1304a/types_protobuf-7.35.1.20261215-py3-none-any.whl", hash = "sha256:cf868f2aa491a89b42d72a9e09b3c8fc0b2a28389e144fa248ac53105747a454", size = 86475, upload-time = "2026-12-15T20:56:25.18Z" },
+    { url = "https://files.pythonhosted.org/packages/0b/2a/c394f307e2418b742698d700e512d6537746f309b913e160b61449495f12/types_protobuf-7.36.2.20261217-py3-none-any.whl", hash = "sha256:850dfd5ebf3053a7ca88f66f491933f932b9f95e92e19c04b6c1413406571302", size = 90760, upload-time = "2026-12-17T07:52:00.215Z" },
 ]
 
 [[package]]
 name = "types-pytz"
-version = "2026.6.0.20261206"
+version = "2026.6.0.20261217"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d0/1b/e920e7ff487c85c1cfb05037fed5b72d75787d1a97abba91d28792b87554/types_pytz-2026.6.0.20261206.tar.gz", hash = "sha256:0f431501c84bfdd83814246e0e499c62545b2032b95e58fdbc60c25c8e06eb59", size = 11195, upload-time = "2026-12-06T09:35:37.723Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/97/ee/06e5f37e12e48f38479cc22a228b7e1af7563d83685005b850fc70f4101d/types_pytz-2026.6.0.20261217.tar.gz", hash = "sha256:09ae2f3948cc65f6d521847441df455e4eaaaa3fcb56b7c7e858a53f19c302f1", size = 11372, upload-time = "2026-12-17T07:52:36.223Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f8/5b/d792f96a30529a547dfaf2d35c325e31c7f04ebd822579011cf1053fda81/types_pytz-2026.6.0.20261206-py3-none-any.whl", hash = "sha256:e099103b2a0599e44ac5fcde1810d1505c71942b2edd687f6067fcbabdd78b08", size = 10161, upload-time = "2026-12-06T09:35:36.875Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/6b/db9304bd984f9da9368d700213afe91c704c7265af7f491048da6c7d7c22/types_pytz-2026.6.0.20261217-py3-none-any.whl", hash = "sha256:42a6e7e34a2a3ba4b2666307dd28ca128caade5a7aedf892365ca43a6dc717ca", size = 10163, upload-time = "2026-12-17T07:52:35.536Z" },
 ]
 
 [[package]]
