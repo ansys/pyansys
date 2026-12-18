@@ -78,14 +78,7 @@ tools = [
     "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
 ]
-mcp = [
-    "ansys-mapdl-mcp==0.3.2",
-    "ansys-lumerical-mcp==0.1.0",
-    "ansys-fluent-mcp==0.11.0",
-    "ansys-mechanical-mcp==0.3.1",
-    "ansys-aedt-mcp==0.6.1",
-    "ansys-cfx-mcp==0.2.0",
-]
+mcp = ["pyansys-mcp==0.1.0"]
 all = [
     # MAPDL - ALL
     "ansys-mapdl-reader==0.56.0",
@@ -99,12 +92,7 @@ all = [
     "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
     # MCP
-    "ansys-mapdl-mcp==0.3.2",
-    "ansys-lumerical-mcp==0.1.0",
-    "ansys-fluent-mcp==0.11.0",
-    "ansys-mechanical-mcp==0.3.1",
-    "ansys-aedt-mcp==0.6.1",
-    "ansys-cfx-mcp==0.2.0",
+    "pyansys-mcp==0.1.0",
 ]
 
 [project.urls]

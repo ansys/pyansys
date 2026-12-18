@@ -257,6 +257,7 @@ html_theme_options = {
     "github_url": "https://github.com/ansys/pyansys",
     "external_links": [
         {"name": "Developer portal", "url": "https://developer.synopsys.com/"},
+        {"name": "MCP", "url": "https://mcp.docs.pyansys.com/"},
     ],
     "show_prev_next": False,
     "show_breadcrumbs": True,

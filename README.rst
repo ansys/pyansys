@@ -97,7 +97,11 @@ Other tools delivered as part of the metapackage are:
 - `PyAnsys Units <https://units.docs.pyansys.com/>`_: Pythonic interface for units, unit systems, and unit conversions.
 - `PyMaterials Manager <https://manager.materials.docs.pyansys.com/>`_: Python package for unifying material management across the Ansys portfolio.
 
-Currently, the ``pyansys`` metapackage is also delivering PyAnsys-based MCP (Model Context Protocol) packages, which are:
+The `PyAnsys MCP Hub <https://mcp.docs.pyansys.com/>`_ helps discover and
+install MCP servers built with PyAnsys libraries. Install the hub to get all MCP
+servers, or install individual servers for specific Ansys products.
+
+The PyAnsys-based MCP servers are:
 
 - `PyMAPDL MCP <https://mapdl-mcp.docs.pyansys.com/>`_: MCP server that provides seamless integration between AI assistants and Ansys MAPDL through PyMAPDL.
 - `PyLumerical MCP <https://lumerical-mcp.docs.pyansys.com/>`_: MCP server that provides seamless integration between AI assistants and Ansys Lumerical through PyLumerical.
