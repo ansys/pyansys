@@ -95,6 +95,30 @@
       <script src="_static/landing-page/js/project_cards.js"></script>
     </section>
 
+    <!-- ===================== MCP Call-to-Action ===================== -->
+    <div class="workflow-cta">
+      <div class="workflow-cta-left">
+        <div class="workflow-cta-icon">
+          <script src="https://unpkg.com/lucide@latest"></script>
+          <i data-lucide="sparkles"></i>
+          <script>
+            lucide.createIcons();
+          </script>
+        </div>
+        <div>
+          <h3 class="workflow-cta-title">PyAnsys MCPs</h3>
+          <div class="workflow-content">
+            Connect AI assistants like Synopsys Autopilot, Claude and GPT directly to Ansys products. The PyAnsys MCP Hub provides a collection of Model Context Protocol servers for PyAnsys libraries.
+          </div>
+        </div>
+        <div class="workflow-cta-btn-container">
+          <a href="https://mcp.docs.pyansys.com/" class="workflow-cta-btn btn btn-primary">
+            Explore
+          </a>
+        </div>
+      </div>
+    </div>
+
     <!-- ===================== Blogs Section ===================== -->
     <section id="blogs">
       <h2>Recent blogs

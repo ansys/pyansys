@@ -433,6 +433,30 @@ textarea.form-control {
   font-weight: 600;
 }
 
+/**
+ * Project Card MCP Badge
+ */
+.project-mcp-badge {
+  color: #615655;
+  position: absolute;
+  top: 0.75rem; /* Already in rem */
+  left: 1rem; /* Already in rem */
+  background: #f7f7f7;
+  box-shadow:
+    0 0.0625rem 0.125rem 0 rgba(0, 0, 0, 0.08),
+    0 0.125rem 0.25rem 0 rgba(0, 0, 0, 0.12); /* 1px = 0.0625rem, 2px = 0.125rem, 4px = 0.25rem */
+  border-radius: 0.5rem; /* Already in rem */
+  display: flex;
+  align-items: center;
+  gap: 0.125rem; /* Already in rem */
+  z-index: 2;
+  padding: 0 0.25rem; /* Already in rem */
+}
+
+.project-mcp-text {
+  font-weight: 600;
+}
+
 /* Override ansys-sphinx-theme PR #943: the theme hides the primary sidebar when
    there are no nav <li> items (hidden toctree). Force it to show on the index page. */
 #pst-primary-sidebar.bd-sidebar-primary:not(:has(nav.bd-links li)):not(

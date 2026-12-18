@@ -13,6 +13,12 @@
             <span class="project-star-count">{{ metadata.get('github_stars', 0) }}</span>
         </span>
     {%- endif %}
+    {%- if metadata.get('mcp_available') %}
+        <span class="project-mcp-badge" title="MCP server available">
+            <span class="project-mcp-icon">&#10024;</span>
+            <span class="project-mcp-text">MCP</span>
+        </span>
+    {%- endif %}
     <img class="project-thumbnail" src="{{ metadata['thumbnail'] }}" />
     <div class="sd-card-body">
         <p class="sd-card-title sd-font-weight-bold">{{ metadata['name'] }}</p>
