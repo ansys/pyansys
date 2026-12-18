@@ -1,11 +1,12 @@
 """Configuration file for docs.pyansys.com landing page."""
 
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
 import re
 import subprocess
+import tempfile
 import tomllib
 
 from ansys_sphinx_theme import ansys_favicon, get_version_match
@@ -154,6 +155,34 @@ def get_last_metapackage_release():
     return last_release.tag_name
 
 
+MCP_SLUGS_CACHE_PATH = Path(tempfile.gettempdir()) / "pyansys-doc-mcp-slugs-cache.json"
+MCP_SLUGS_CACHE_TTL = timedelta(hours=24)
+
+
+def _read_mcp_slugs_cache() -> set[str] | None:
+    """Return the cached MCP slugs if the cache file exists and is still fresh."""
+    if not MCP_SLUGS_CACHE_PATH.exists():
+        return None
+    try:
+        cache = json.loads(MCP_SLUGS_CACHE_PATH.read_text(encoding="utf-8"))
+        cached_at = datetime.fromisoformat(cache["cached_at"])
+        if datetime.now(timezone.utc) - cached_at > MCP_SLUGS_CACHE_TTL:
+            return None
+        return set(cache["slugs"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
+def _write_mcp_slugs_cache(slugs: set[str]) -> None:
+    """Persist the MCP slugs to disk so subsequent builds can skip the PyPI request."""
+    try:
+        MCP_SLUGS_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
+        cache = {"cached_at": datetime.now(timezone.utc).isoformat(), "slugs": sorted(slugs)}
+        MCP_SLUGS_CACHE_PATH.write_text(json.dumps(cache), encoding="utf-8")
+    except OSError:
+        pass
+
+
 def get_available_mcp_slugs() -> set[str]:
     """Retrieve the product slugs that have an MCP server in the ``pyansys-mcp`` metapackage.
 
@@ -161,12 +190,20 @@ def get_available_mcp_slugs() -> set[str]:
     ``ansys-mapdl-mcp``). This returns the set of ``<slug>`` values found, which is then matched
     against each project's documentation subdomain (for example, ``mapdl.docs.pyansys.com``) to
     flag projects that already have an MCP server available.
+
+    The result is cached on disk for ``MCP_SLUGS_CACHE_TTL`` to avoid querying PyPI on every
+    doc build, such as during local ``sphinx-autobuild`` iterations.
     """
+    cached_slugs = _read_mcp_slugs_cache()
+    if cached_slugs is not None:
+        return cached_slugs
+
     try:
         resp = requests.get("https://pypi.org/pypi/pyansys-mcp/json", timeout=10)
         resp.raise_for_status()
         requires_dist = resp.json()["info"].get("requires_dist") or []
     except (requests.exceptions.RequestException, KeyError, ValueError):
+        print("WARNING: could not retrieve pyansys-mcp metadata from PyPI; MCP badges disabled.")
         return set()
 
     slugs = set()
@@ -176,6 +213,8 @@ def get_available_mcp_slugs() -> set[str]:
         match = re.fullmatch(r"ansys-(.+)-mcp", name)
         if match:
             slugs.add(match.group(1))
+
+    _write_mcp_slugs_cache(slugs)
     return slugs
 
 
@@ -294,7 +333,7 @@ html_theme_options = {
     "github_url": "https://github.com/ansys/pyansys",
     "external_links": [
         {"name": "Developer portal", "url": "https://developer.synopsys.com/"},
-        {"name": '<i class="fas fa-robot" aria-hidden="true"></i> MCP', "url": "https://mcp.docs.pyansys.com/"},
+        {"name": "✨ MCP", "url": "https://mcp.docs.pyansys.com/"},
     ],
     "show_prev_next": False,
     "show_breadcrumbs": True,
