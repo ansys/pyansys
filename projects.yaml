@@ -825,9 +825,9 @@ projects:
     description: Model Context Protocol (MCP) server that provides seamless integration between AI assistants and Ansys Lumerical through PyLumerical.
     thumbnail: _static/thumbnails/pylumerical.png
     repository: https://github.com/ansys/pylumerical-mcp
-    families: [Optical, AI]
+    families: [Optics, AI]
     tags: [Tools]
-    icon: _static/icons/optical.svg
+    icon: _static/icons/optics.svg
     documentation:
       base: https://lumerical-mcp.docs.pyansys.com/version/stable/index.html
       user_guide: https://lumerical-mcp.docs.pyansys.com/version/stable/user_guide/index.html
