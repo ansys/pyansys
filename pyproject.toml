@@ -61,7 +61,7 @@ dependencies = [
     "ansys-systemcoupling-core==0.13.1",
     "ansys-turbogrid-core==0.9.7",
     "ansys-workbench-core==0.15.0",
-    "pyaedt==1.11.0",
+    "pyaedt==1.12.0",
     "pyedb==0.90.0",
     "pygranta==2027.1.0",
     "pytwin==0.13.1",
