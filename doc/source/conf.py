@@ -4,6 +4,7 @@ from datetime import datetime
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import tomllib
 
@@ -153,6 +154,31 @@ def get_last_metapackage_release():
     return last_release.tag_name
 
 
+def get_available_mcp_slugs() -> set[str]:
+    """Retrieve the product slugs that have an MCP server in the ``pyansys-mcp`` metapackage.
+
+    Each MCP server dependency of ``pyansys-mcp`` is named ``ansys-<slug>-mcp`` (for example,
+    ``ansys-mapdl-mcp``). This returns the set of ``<slug>`` values found, which is then matched
+    against each project's documentation subdomain (for example, ``mapdl.docs.pyansys.com``) to
+    flag projects that already have an MCP server available.
+    """
+    try:
+        resp = requests.get("https://pypi.org/pypi/pyansys-mcp/json", timeout=10)
+        resp.raise_for_status()
+        requires_dist = resp.json()["info"].get("requires_dist") or []
+    except (requests.exceptions.RequestException, KeyError, ValueError):
+        return set()
+
+    slugs = set()
+    for requirement in requires_dist:
+        # Requirement strings look like "ansys-mapdl-mcp==0.3.2"
+        name = re.split(r"[<>=!; (]", requirement, maxsplit=1)[0].strip()
+        match = re.fullmatch(r"ansys-(.+)-mcp", name)
+        if match:
+            slugs.add(match.group(1))
+    return slugs
+
+
 def convert_yaml_to_json():
     """
     Convert a YAML file to a JSON file.
@@ -177,8 +203,19 @@ def convert_yaml_to_json():
     starred, others = [], []
 
     gh_client = github.Github(os.getenv("GITHUB_TOKEN", None))
+    mcp_slugs = get_available_mcp_slugs()
 
     for _, proj in projects.items():
+        # Flag the project if its documentation subdomain matches a published MCP server
+        doc_base = proj.get("documentation", {}).get("base", "")
+        slug_match = re.match(r"^https://([^/]+)\.docs\.pyansys\.com", doc_base)
+        proj["mcp_available"] = bool(slug_match) and slug_match.group(1) in mcp_slugs
+        if proj["mcp_available"]:
+            # Surface it as a regular tag too, so it is filterable from the sidebar
+            proj.setdefault("tags", [])
+            if "MCP available" not in proj["tags"]:
+                proj["tags"].append("MCP available")
+
         if gh_client:
             try:
                 # Extract the repository name from the URL
@@ -257,7 +294,7 @@ html_theme_options = {
     "github_url": "https://github.com/ansys/pyansys",
     "external_links": [
         {"name": "Developer portal", "url": "https://developer.synopsys.com/"},
-        {"name": "MCP", "url": "https://mcp.docs.pyansys.com/"},
+        {"name": '<i class="fas fa-robot" aria-hidden="true"></i> MCP', "url": "https://mcp.docs.pyansys.com/"},
     ],
     "show_prev_next": False,
     "show_breadcrumbs": True,
