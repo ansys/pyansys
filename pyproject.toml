@@ -74,7 +74,6 @@ tools = [
     "ansys-materials-manager==0.4.0",
     "ansys-tools-common==0.5.4",
     "ansys-tools-filetransfer==0.2.2",
-    "ansys-tools-protoc-helper==0.7.0",
     "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
 ]
@@ -95,7 +94,6 @@ all = [
     "ansys-materials-manager==0.4.0",
     "ansys-tools-common==0.5.4",
     "ansys-tools-filetransfer==0.2.2",
-    "ansys-tools-protoc-helper==0.7.0",
     "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
     # MCP
