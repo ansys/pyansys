@@ -41,6 +41,10 @@
   /* Badges */
   --badge-mr: 0.3125rem;
 
+  /* Project Card Corner Badges (star count, MCP availability) */
+  --badge-corner-bg: #f7f7f7;
+  --badge-corner-color: #4a4241; /* WCAG AAA (7:1+) against --badge-corner-bg */
+
   /* Workflow CTA */
   --workflow-cta-mt: 2.5rem;
   --workflow-cta-mb: 2rem;
@@ -60,6 +64,7 @@
   --workflow-cta-btn-radius: 0.25rem;
   --workflow-cta-btn-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.2);
   --workflow-cta-btn-hover-bg: #ececec;
+  --workflow-cta-btn-hover-color: #000;
 
   /* Stars */
   --star-text-color: #353535;
@@ -79,6 +84,8 @@ html[data-theme="dark"] {
   --workflow-cta-btn-border: 1px solid #353535;
   --workflow-cta-btn-hover-bg: #ccc;
   --star-text-color: #ececec;
+  --badge-corner-bg: #2b2b2b;
+  --badge-corner-color: #ececec; /* WCAG AAA (7:1+) against --badge-corner-bg */
 }
 
 /**
@@ -397,6 +404,28 @@ textarea.form-control {
 
 .workflow-cta-btn:hover {
   background: var(--workflow-cta-btn-hover-bg) !important;
+  color: var(--workflow-cta-btn-hover-color) !important;
+}
+
+@media (max-width: 48rem) {
+  /* Stack the banner content and let the button span the full width. */
+  .workflow-cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .workflow-cta-left {
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .workflow-cta-btn-container {
+    align-self: stretch;
+  }
+
+  .workflow-cta-btn {
+    max-width: none;
+  }
 }
 
 /**
@@ -410,14 +439,13 @@ textarea.form-control {
 }
 
 /**
- * Project Card Star Badge
+ * Project Card Corner Badges (star count, MCP availability)
  */
-.project-star-badge {
-  color: #615655;
+.project-corner-badge {
+  color: var(--badge-corner-color);
   position: absolute;
   top: 0.75rem; /* Already in rem */
-  right: 1rem; /* Already in rem */
-  background: #f7f7f7;
+  background: var(--badge-corner-bg);
   box-shadow:
     0 0.0625rem 0.125rem 0 rgba(0, 0, 0, 0.08),
     0 0.125rem 0.25rem 0 rgba(0, 0, 0, 0.12); /* 1px = 0.0625rem, 2px = 0.125rem, 4px = 0.25rem */
@@ -427,30 +455,18 @@ textarea.form-control {
   gap: 0.125rem; /* Already in rem */
   z-index: 2;
   padding: 0 0.25rem; /* Already in rem */
+}
+
+.project-star-badge {
+  right: 1rem; /* Already in rem */
 }
 
 .project-star-count {
   font-weight: 600;
 }
 
-/**
- * Project Card MCP Badge
- */
 .project-mcp-badge {
-  color: #615655;
-  position: absolute;
-  top: 0.75rem; /* Already in rem */
   left: 1rem; /* Already in rem */
-  background: #f7f7f7;
-  box-shadow:
-    0 0.0625rem 0.125rem 0 rgba(0, 0, 0, 0.08),
-    0 0.125rem 0.25rem 0 rgba(0, 0, 0, 0.12); /* 1px = 0.0625rem, 2px = 0.125rem, 4px = 0.25rem */
-  border-radius: 0.5rem; /* Already in rem */
-  display: flex;
-  align-items: center;
-  gap: 0.125rem; /* Already in rem */
-  z-index: 2;
-  padding: 0 0.25rem; /* Already in rem */
 }
 
 .project-mcp-text {

@@ -1,0 +1,21 @@
+{%- macro render_cta(title, description, icon, url) -%}
+{%- set cta_id = title | lower | replace(' ', '-') %}
+<div class="workflow-cta" role="region" aria-labelledby="{{ cta_id }}-cta-title">
+    <div class="workflow-cta-left">
+        <div class="workflow-cta-icon">
+            <i data-lucide="{{ icon }}" aria-hidden="true"></i>
+        </div>
+        <div>
+            <h3 class="workflow-cta-title" id="{{ cta_id }}-cta-title">{{ title }}</h3>
+            <div class="workflow-content">
+                {{ description }}
+            </div>
+        </div>
+        <div class="workflow-cta-btn-container">
+            <a href="{{ url }}" class="workflow-cta-btn btn btn-primary" aria-label="Explore {{ title }}">
+                Explore
+            </a>
+        </div>
+    </div>
+</div>
+{%- endmacro %}
