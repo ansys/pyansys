@@ -101,15 +101,6 @@ The `PyAnsys MCP Hub <https://mcp.docs.pyansys.com/>`_ helps discover and
 install MCP servers built with PyAnsys libraries. Install the hub to get all MCP
 servers, or install individual servers for specific Ansys products.
 
-The PyAnsys-based MCP servers are:
-
-- `PyMAPDL MCP <https://mapdl-mcp.docs.pyansys.com/>`_: MCP server that provides seamless integration between AI assistants and Ansys MAPDL through PyMAPDL.
-- `PyLumerical MCP <https://lumerical-mcp.docs.pyansys.com/>`_: MCP server that provides seamless integration between AI assistants and Ansys Lumerical through PyLumerical.
-- `PyFluent MCP <https://fluent-mcp.docs.pyansys.com/>`_: MCP server that provides seamless integration between AI assistants and Ansys Fluent through PyFluent.
-- `PyMechanical MCP <https://mechanical-mcp.docs.pyansys.com/>`_: MCP server that provides seamless integration between AI assistants and Ansys Mechanical through PyMechanical.
-- `PyAEDT MCP <https://aedt-mcp.docs.pyansys.com/>`_: MCP server that provides seamless integration between AI assistants and Ansys Electronic Desktop through PyAEDT.
-- `PyCFX MCP <https://cfx-mcp.docs.pyansys.com/>`_: MCP server that provides seamless integration between AI assistants and Ansys CFX through PyCFX.
-
 Much effort is underway to continue expanding and developing packages in the
 `PyAnsys GitHub <https://github.com/ansys/>`__ account. On the ``Issues`` page
 for each package, you can post issues and request new features. You can also feel
