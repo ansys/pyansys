@@ -9,7 +9,7 @@
     {% from "_templates/cta_banner.html" import render_cta %}
 
     <!-- Lucide icons: loaded once and initialized by project_cards.js -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@1.94.0"></script>
 
     <!-- ===================== Carousel Section ===================== -->
     <div id="customCarousel" class="carousel slide" data-bs-ride="carousel">
