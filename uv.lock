@@ -5583,7 +5583,7 @@ graphics = [
 
 [[package]]
 name = "pyansys"
-version = "2027.1.0b3"
+version = "2027.1.0rc1"
 source = { editable = "." }
 dependencies = [
     { name = "ansys-acp-core" },
