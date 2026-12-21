@@ -82,6 +82,13 @@ extensions = [
     "sphinx_jinja",
 ]
 
+sd_fontawesome_latex = "fontawesome5"
+# Use the same icon package for Sphinx and sphinx-design to avoid loading two versions.
+latex_elements = {"sphinxsetup": "iconpackage=fontawesome5"}
+
+mermaid_cmd = "npx --yes --package=@mermaid-js/mermaid-cli@11.17.0 mmdc"
+mermaid_params = ["-p", str(Path(__file__).parent / "puppeteer-config.json")]
+
 # Static files
 templates_path = ["_templates"]
 html_static_path = ["_static"]
@@ -100,6 +107,7 @@ html_js_files = [
     "landing-page/js/blogs.js",
     "landing-page/js/testimonials.js",
     "js/blog_sidebar.js",
+    "js/external_links.js",
 ]
 
 metadata = Path(__file__).parent.parent.parent / "projects.yaml"
@@ -247,6 +255,9 @@ html_context = {
 html_theme_options = {
     "logo": "pyansys",
     "github_url": "https://github.com/ansys/pyansys",
+    "external_links": [
+        {"name": "Developer portal", "url": "https://developer.synopsys.com/"},
+    ],
     "show_prev_next": False,
     "show_breadcrumbs": True,
     "collapse_navigation": True,
