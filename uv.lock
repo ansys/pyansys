@@ -2571,15 +2571,15 @@ wheels = [
 
 [[package]]
 name = "django-guardian"
-version = "3.5.3"
+version = "3.5.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/84/88/b7ef5cc3dc079ebb7e3183d5d31db44be8ae83c29dc08f40aa60755db21b/django_guardian-3.5.3.tar.gz", hash = "sha256:049cbc325643b4d3c7a9f35400d3a811f315730b61e2e8c55bbcc1abeb1ed13c", size = 125000, upload-time = "2026-12-10T08:13:43.217Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/23/cc/57e4d8736fd40de667b60e0645427c4dd57c452c78d0ac23d1838b21ad20/django_guardian-3.5.4.tar.gz", hash = "sha256:a9d18c85f1c726595e8e4cb992058b229fcd3a0ee62ff9e7d12cfbc3dbac4f71", size = 132009, upload-time = "2026-12-22T00:06:48.258Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ad/90/e75cdfa8705262954029fc4495561bf181a5b4a75ce3cb86ab79749aa71f/django_guardian-3.5.3-py3-none-any.whl", hash = "sha256:c79911fd791842c4d0d11766c69007a6d29fa23cf58a58b01a1b44f9af9a5a02", size = 160151, upload-time = "2026-12-10T08:13:41.896Z" },
+    { url = "https://files.pythonhosted.org/packages/20/01/c2d69c05895ecf65866929dba96fa364b69d9c3c332c21abbe86624a85c3/django_guardian-3.5.4-py3-none-any.whl", hash = "sha256:ca575e9411ea3e36bd61fbdf78b26e2f8cfc63522c8b15f51b8a418e599621ed", size = 167995, upload-time = "2026-12-22T00:06:46.943Z" },
 ]
 
 [[package]]
@@ -2716,19 +2716,19 @@ wheels = [
 
 [[package]]
 name = "fastmcp"
-version = "4.2.10"
+version = "4.2.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fastmcp-slim", extra = ["client", "server"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/92/2d/1e6ea9af02f1dd532dab2afb5ecb9725248081f3f972c814a6fefbcbd359/fastmcp-4.2.10.tar.gz", hash = "sha256:3bf4e2e8efdd6ea96a84bbc091249edb575dd9ac6566eed3bcd748d6247f9943", size = 42278665, upload-time = "2026-12-15T18:00:09.149Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bb/f7/b554f5a347bad7e96aa6b0d40211273314fc5e239d61c6f8d6a48d44a88e/fastmcp-4.2.11.tar.gz", hash = "sha256:85f89f73cc5fd942c7f7eb5f36716fc4addbe20d740c1e23886453eff46ec0b9", size = 42357453, upload-time = "2026-12-22T05:11:44.373Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/77/b5/95a84488e6190a1f99f46d3c22e221014aa99206b00ff92017dd5116a134/fastmcp-4.2.10-py3-none-any.whl", hash = "sha256:1a1d4388480eb09ea4597a414cf3400b89bd06d12d9d47d4ac70fc072964deb6", size = 8273, upload-time = "2026-12-15T18:00:06.906Z" },
+    { url = "https://files.pythonhosted.org/packages/58/72/30445a4b1c1b5e57b3e4953d6d90e01a14f0aa489db17cd32f83565b2026/fastmcp-4.2.11-py3-none-any.whl", hash = "sha256:e27edb678f0c30f586ba97f504e84bbb4726e2ca0e20ae5f75e82579e17f7a3f", size = 8274, upload-time = "2026-12-22T05:11:42.295Z" },
 ]
 
 [[package]]
 name = "fastmcp-slim"
-version = "4.2.10"
+version = "4.2.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "mcp-types" },
@@ -2739,9 +2739,9 @@ dependencies = [
     { name = "rich" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1a/04/603dd3060c002fbb5eb4a82aba64932397e40cda6f6dd9877adf35707a9c/fastmcp_slim-4.2.10.tar.gz", hash = "sha256:dc0513078d42a5f4382c827ea137fa72a7e437040d2233881a36be7c3e22d4cd", size = 872263, upload-time = "2026-12-15T17:59:39.025Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/39/2b/7b369d779441ad654bb09792aeb0aabccc36bff23401413fc9cc51fb6429/fastmcp_slim-4.2.11.tar.gz", hash = "sha256:0fd9cd6a10602eafe78359dc35d07d22fd11f6238d9fe837d8adf77370ddbfb2", size = 890574, upload-time = "2026-12-22T05:10:44.92Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ef/1b/79540a36ae7a96785e2dab0967fc3462abb9f58cf268b37c56fd16b8c57d/fastmcp_slim-4.2.10-py3-none-any.whl", hash = "sha256:9f766c00705f6922cd005a5d177439dc7957538ef4870457b9ca7b85b918b2d5", size = 1065980, upload-time = "2026-12-15T17:59:37.579Z" },
+    { url = "https://files.pythonhosted.org/packages/24/9a/136f034a821ce1382911ebae93a5a5f27407a36da4b5760db5824afdacc7/fastmcp_slim-4.2.11-py3-none-any.whl", hash = "sha256:a7ca6d08c609a645ffb8931c37b4a5c7efbabdc8a965871f9ae3885c658e3649", size = 1086183, upload-time = "2026-12-22T05:10:43.417Z" },
 ]
 
 [package.optional-dependencies]
@@ -2756,6 +2756,7 @@ client = [
     { name = "py-key-value-aio", extra = ["filetree", "memory"] },
     { name = "pyyaml" },
     { name = "starlette" },
+    { name = "truststore", marker = "sys_platform != 'emscripten'" },
 ]
 server = [
     { name = "beartype", marker = "python_full_version >= '3.15'" },
@@ -2777,6 +2778,7 @@ server = [
     { name = "python-multipart" },
     { name = "pyyaml" },
     { name = "starlette" },
+    { name = "truststore", marker = "sys_platform != 'emscripten'" },
     { name = "uncalled-for" },
     { name = "uvicorn" },
     { name = "watchfiles" },
@@ -3135,11 +3137,11 @@ wheels = [
 
 [[package]]
 name = "griffelib"
-version = "2.4.1"
+version = "2.5.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/36/e2/0f5d8ed08766bc6dcd3eebf5a6623d83cbca33a6e4c90aef57156ce745ad/griffelib-2.4.1.tar.gz", hash = "sha256:40c028dd2e623f464423f0e11e3c553158f1cf4f1368239a370534d73e1407ff", size = 245153, upload-time = "2026-10-22T11:20:03.705Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ca/bc/221710187cb9739b178bf3638bbe74928cde13bb95bd974d47eb162e6428/griffelib-2.5.0.tar.gz", hash = "sha256:9b920dc4da5bcd5bd14b34a8bc5e757ac43f2b03e580836aaf393210fcec6375", size = 257398, upload-time = "2026-12-21T20:25:33.752Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/02/1156d5f5307f573b901b14373848b84e69ca6cab09169b8cc97d16a181f9/griffelib-2.4.1-py3-none-any.whl", hash = "sha256:76bc562f936ad1ce198d2cf6d0731bd5c92a7d934b69ef828ef22ee0ffdb62ce", size = 172983, upload-time = "2026-10-22T11:19:59.843Z" },
+    { url = "https://files.pythonhosted.org/packages/ca/32/3d23054a0c8d96fec75a3dfb5a9c3483ba227d9a3fc757b84afc2b6cc443/griffelib-2.5.0-py3-none-any.whl", hash = "sha256:585fde796d3766998962a7cf9b7f8c4764087b54d53d40a1100611456552c1c8", size = 174682, upload-time = "2026-12-21T20:25:30.286Z" },
 ]
 
 [[package]]
@@ -7653,7 +7655,7 @@ wheels = [
 
 [[package]]
 name = "trame-pyvista"
-version = "0.3.7"
+version = "0.3.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyvista" },
@@ -7668,9 +7670,9 @@ dependencies = [
     { name = "trame-vuetify" },
     { name = "wslink" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e0/cd/3dbbfbfc1ad2d4ab28d7e09b216c5ad6a6fbf2f43433463efcff67d88753/trame_pyvista-0.3.7.tar.gz", hash = "sha256:36e441cb000e5937d35d5d8dbb6221ac43ae32c97131ceef3f4cfce54d383e83", size = 132005, upload-time = "2026-12-17T18:55:17.613Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/85/ac/a1e9aab0bbfaffbdbdbd3c56bca331255fb0cbb61a568319204840c3d86e/trame_pyvista-0.3.8.tar.gz", hash = "sha256:86fea96d530a3680b98d5905f535fc0061070b9d322573da521ae44f149c0c9e", size = 132012, upload-time = "2026-12-22T03:20:50.09Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/27/8b/2e475cd3a6e5dba311cde5d6370fb74c3e804be101d56af9b3ace0bc1c03/trame_pyvista-0.3.7-py3-none-any.whl", hash = "sha256:bc4200e665c63d36a0061cd987e6acb6ceaedd5b0fd19aa7b719341117396155", size = 43985, upload-time = "2026-12-17T18:55:16.46Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/d7/5d09785493527914c0585b53ba51a921b33ab21cef7c61c5a315ab7a3641/trame_pyvista-0.3.8-py3-none-any.whl", hash = "sha256:c30427e07e441c9a8397caa0e918241b456c0f6c0b3b5978282dfa18690c1d72", size = 44012, upload-time = "2026-12-22T03:20:48.937Z" },
 ]
 
 [package.optional-dependencies]
@@ -7714,16 +7716,16 @@ wheels = [
 
 [[package]]
 name = "trame-server"
-version = "4.1.3"
+version = "4.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "more-itertools" },
     { name = "trame-common" },
     { name = "wslink" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1a/b8/fe131013253c9afa3f12b9b82fb1942bd6ca7d9a2548661fa34a37217ff4/trame_server-4.1.3.tar.gz", hash = "sha256:ba865232498c251aa1bac146f9fd20bb3ca6874179a1139103b07813773b674a", size = 48131, upload-time = "2026-11-26T02:58:17.432Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/04/fa/e05526bb256cdede7cd671c9421fc54834abc0b0a7ae8b78aa7888717205/trame_server-4.2.0.tar.gz", hash = "sha256:9eb17770ec8f02da3ca8242dac2f443c6cd226f574a01fa8988d0a1ab8dd6777", size = 50417, upload-time = "2026-12-16T18:16:31.926Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/21/17/38a7a3f088245460acf8109b0cd7b8eb645329eccbf377cc4695e9b2aa28/trame_server-4.1.3-py3-none-any.whl", hash = "sha256:e8ad48529fe18d84597a2a036c53f46cb0c4269675d526d40b5ef7bb53557d43", size = 55733, upload-time = "2026-11-26T02:58:16.115Z" },
+    { url = "https://files.pythonhosted.org/packages/f9/64/1b3186066d0d0eb769eff7eab0f510b1166a97f18ea3f3f948908c4466f6/trame_server-4.2.0-py3-none-any.whl", hash = "sha256:5529dc2f6da6c75fdfead39bf9f1ce65a8f326aa7410eb4cf02a93375f2ca912", size = 57843, upload-time = "2026-12-16T18:16:30.518Z" },
 ]
 
 [[package]]
