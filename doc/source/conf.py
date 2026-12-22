@@ -174,7 +174,7 @@ def _read_mcp_slugs_cache() -> set[str] | None:
 
 
 def _write_mcp_slugs_cache(slugs: set[str]) -> None:
-    """Persist the MCP slugs to disk so subsequent builds can skip the PyPI request."""
+    """Persist the MCP slugs to disk so subsequent builds can skip the GitHub request."""
     try:
         MCP_SLUGS_CACHE_PATH.parent.mkdir(parents=True, exist_ok=True)
         cache = {"cached_at": datetime.now(timezone.utc).isoformat(), "slugs": sorted(slugs)}
@@ -191,7 +191,11 @@ def get_available_mcp_slugs() -> set[str]:
     against each project's documentation subdomain (for example, ``mapdl.docs.pyansys.com``) to
     flag projects that already have an MCP server available.
 
-    The result is cached on disk for ``MCP_SLUGS_CACHE_TTL`` to avoid querying PyPI on every
+    The dependencies are read straight from the ``main`` branch of the ``ansys/pyansys-mcp``
+    repository, so this reflects what is currently being developed rather than the latest
+    PyPI release.
+
+    The result is cached on disk for ``MCP_SLUGS_CACHE_TTL`` to avoid querying GitHub on every
     doc build, such as during local ``sphinx-autobuild`` iterations.
     """
     cached_slugs = _read_mcp_slugs_cache()
@@ -199,16 +203,22 @@ def get_available_mcp_slugs() -> set[str]:
         return cached_slugs
 
     try:
-        resp = requests.get("https://pypi.org/pypi/pyansys-mcp/json", timeout=10)
+        resp = requests.get(
+            "https://raw.githubusercontent.com/ansys/pyansys-mcp/main/pyproject.toml",
+            timeout=10,
+        )
         resp.raise_for_status()
-        requires_dist = resp.json()["info"].get("requires_dist") or []
-    except (requests.exceptions.RequestException, KeyError, ValueError):
-        print("WARNING: could not retrieve pyansys-mcp metadata from PyPI; MCP badges disabled.")
+        dependencies = tomllib.loads(resp.text)["project"]["dependencies"]
+    except (requests.exceptions.RequestException, tomllib.TOMLDecodeError, KeyError):
+        print(
+            "WARNING: could not retrieve pyansys-mcp's pyproject.toml from its main branch; "
+            "MCP badges disabled."
+        )
         return set()
 
     slugs = set()
-    for requirement in requires_dist:
-        # Requirement strings look like "ansys-mapdl-mcp==0.3.2"
+    for requirement in dependencies:
+        # Dependency strings look like "ansys-mapdl-mcp==0.3.2"
         name = re.split(r"[<>=!; (]", requirement, maxsplit=1)[0].strip()
         match = re.fullmatch(r"ansys-(.+)-mcp", name)
         if match:
