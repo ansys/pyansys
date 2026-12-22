@@ -77,7 +77,16 @@ tools = [
     "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
 ]
-mcp = ["pyansys-mcp @ git+https://github.com/ansys/pyansys-mcp.git"]
+mcp = [
+    "ansys-aedt-mcp==0.6.3",
+    "ansys-common-mcp==0.3.6",
+    "ansys-hps-mcp==0.1.0",
+    "ansys-fluent-mcp==0.11.0",
+    "ansys-geometry-mcp==0.1.0",
+    "ansys-lumerical-mcp==0.1.0",
+    "ansys-mapdl-mcp==0.3.2",
+    "ansys-mechanical-mcp==0.3.1",
+]
 all = [
     # MAPDL - ALL
     "ansys-mapdl-reader==0.56.0",
@@ -85,12 +94,19 @@ all = [
     "ansys-fluent-visualization==0.30.0",
     # TOOLS
     "ansys-materials-manager==0.4.0",
+    "ansys-common-mcp==0.3.6",
     "ansys-tools-common==0.5.4",
     "ansys-tools-filetransfer==0.2.2",
     "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
     # MCP
-    "pyansys-mcp @ git+https://github.com/ansys/pyansys-mcp.git",
+    "ansys-aedt-mcp==0.6.3",
+    "ansys-hps-mcp==0.1.0",
+    "ansys-fluent-mcp==0.11.0",
+    "ansys-geometry-mcp==0.1.0",
+    "ansys-lumerical-mcp==0.1.0",
+    "ansys-mapdl-mcp==0.3.2",
+    "ansys-mechanical-mcp==0.3.1",
 ]
 
 [project.urls]
