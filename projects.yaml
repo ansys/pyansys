@@ -795,6 +795,17 @@ projects:
     documentation:
       base: https://review-bot.docs.pyansys.com/version/stable/index.html
 
+  pyansys-common-mcp:
+    name: PyAnsys Common MCP
+    description: Common utilities for building Model Context Protocol (MCP) servers for PyAnsys libraries.
+    thumbnail: _static/thumbnails/pyansys-common.png
+    repository: https://github.com/ansys/pyansys-common-mcp
+    families: [Others]
+    tags: [Tools]
+    icon: _static/icons/ansys-icon-light.svg
+    documentation:
+      base: https://pyansys-common-mcp.docs.pyansys.com/version/stable/index.html
+
   pyconverter-xml2py:
     name: PyConverter-XML2Py
     description: A Python wrapper to convert XML documentation into Python source code with its Sphinx documentation.
