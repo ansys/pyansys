@@ -77,7 +77,7 @@ tools = [
     "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
 ]
-mcp = ["pyansys-mcp==0.1.0"]
+mcp = ["pyansys-mcp @ git+https://github.com/ansys/pyansys-mcp.git"]
 all = [
     # MAPDL - ALL
     "ansys-mapdl-reader==0.56.0",
@@ -90,7 +90,7 @@ all = [
     "ansys-tools-visualization-interface==0.14.2",
     "pyansys-tools-variableinterop==0.1.4",
     # MCP
-    "pyansys-mcp==0.1.0",
+    "pyansys-mcp @ git+https://github.com/ansys/pyansys-mcp.git",
 ]
 
 [project.urls]
