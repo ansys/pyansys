@@ -8,9 +8,15 @@
     onclick="window.location.href='{{ metadata['documentation']['base'] }}';"
 >
     {%- if metadata.get('github_stars', 0) > 0 %}
-        <span class="project-star-badge">
-            <span class="project-star-icon">&#9733;</span>
+        <span class="project-corner-badge project-star-badge" aria-label="{{ metadata.get('github_stars', 0) }} GitHub stars">
+            <span class="project-star-icon" aria-hidden="true">&#9733;</span>
             <span class="project-star-count">{{ metadata.get('github_stars', 0) }}</span>
+        </span>
+    {%- endif %}
+    {%- if metadata.get('mcp_available') %}
+        <span class="project-corner-badge project-mcp-badge" title="MCP server available" aria-label="MCP server available">
+            <span class="project-mcp-icon" aria-hidden="true">&#10024;</span>
+            <span class="project-mcp-text">MCP</span>
         </span>
     {%- endif %}
     <img class="project-thumbnail" src="{{ metadata['thumbnail'] }}" />
@@ -22,7 +28,7 @@
                     <span class="sd-sphinx-override sd-badge sd-bg-muted sd-text-primary">{{ family }}</span>
                 {%- endfor %}
             {%- endif %}
-            {%- for tag in metadata.get('tags', []) %}
+            {%- for tag in metadata.get('tags', []) if tag != 'MCP available' %}
                 <span class="sd-sphinx-override sd-badge sd-bg-muted sd-text-primary">{{ tag }}</span>
             {%- endfor %}
         </p>

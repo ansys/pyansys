@@ -6,6 +6,11 @@
 
   .. raw:: html
 
+    {% from "_templates/cta_banner.html" import render_cta %}
+
+    <!-- Lucide icons: loaded once and initialized by project_cards.js -->
+    <script src="https://unpkg.com/lucide@1.94.0"></script>
+
     <!-- ===================== Carousel Section ===================== -->
     <div id="customCarousel" class="carousel slide" data-bs-ride="carousel">
       <div class="carousel-background">
@@ -29,28 +34,12 @@
 
 
     <!-- ===================== Workflows Call-to-Action ===================== -->
-    <div class="workflow-cta">
-      <div class="workflow-cta-left">
-        <div class="workflow-cta-icon">
-          <script src="https://unpkg.com/lucide@latest"></script>
-          <i data-lucide="layers"></i>
-          <script>
-            lucide.createIcons();
-          </script>
-        </div>
-        <div>
-          <h3 class="workflow-cta-title">PyAnsys workflows</h3>
-          <div class="workflow-content">
-            Your gateway to advanced engineering automation. Discover how to seamlessly combine multiple PyAnsys libraries to build powerful, real-world simulation and data processing pipelines.
-          </div>
-        </div>
-        <div class="workflow-cta-btn-container">
-          <a href="https://workflows.docs.pyansys.com/" class="workflow-cta-btn btn btn-primary">
-            Explore
-          </a>
-        </div>
-      </div>
-    </div>
+    {{ render_cta(
+      title="PyAnsys workflows",
+      description="Your gateway to advanced engineering automation. Discover how to seamlessly combine multiple PyAnsys libraries to build powerful, real-world simulation and data processing pipelines.",
+      icon="layers",
+      url="https://workflows.docs.pyansys.com/"
+    ) | indent(4) }}
 
     <!-- ===================== Libraries Section ===================== -->
     <section id="libraries">
@@ -94,6 +83,14 @@
 
       <script src="_static/landing-page/js/project_cards.js"></script>
     </section>
+
+    <!-- ===================== MCP Call-to-Action ===================== -->
+    {{ render_cta(
+      title="PyAnsys MCPs",
+      description="Connect AI assistants like Synopsys Autopilot, Claude and GPT directly to Ansys products. The PyAnsys MCP Hub provides a collection of Model Context Protocol servers for PyAnsys libraries.",
+      icon="sparkles",
+      url="https://mcp.docs.pyansys.com/"
+    ) | indent(4) }}
 
     <!-- ===================== Blogs Section ===================== -->
     <section id="blogs">
