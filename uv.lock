@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12, <4"
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
@@ -8,6 +8,11 @@ resolution-markers = [
     "python_full_version == '3.13.*'",
     "python_full_version < '3.13'",
 ]
+
+[options]
+
+[options.prerelease-package]
+ansys-dynamicreporting-core = "allow"
 
 [[package]]
 name = "accessible-pygments"
@@ -613,16 +618,16 @@ wheels = [
 
 [[package]]
 name = "ansys-common-mcp"
-version = "0.3.6"
+version = "0.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fastmcp" },
     { name = "mcp" },
     { name = "pydantic-settings" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9a/c0/df1063a9a6d9009b063fb1a2b38973eec5f972f4a83d0129b26f9ba200c5/ansys_common_mcp-0.3.6.tar.gz", hash = "sha256:97bcf0a7fa701958b004409bf8bc039d7fa14c3f9ebca484fd12336a345f662b", size = 24644, upload-time = "2026-10-05T15:52:08.566Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bc/76/30e5465468cc685a054ccc67430073b4db1a5d534929b7aafd59a3c96201/ansys_common_mcp-0.4.0.tar.gz", hash = "sha256:9e22bc88bc443085a5bed3a637219df98130fb7c034d608f7991d8474a40f8b5", size = 26146, upload-time = "2026-12-22T21:04:04.705Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/40/05/7f69467312ecffb834653f1e42691ed105205c446b7bdad481c4a6e1793a/ansys_common_mcp-0.3.6-py3-none-any.whl", hash = "sha256:5c4f97576335ac14007184515659fa95200a84c80cdc5c1b58b383ae7a5ed1c7", size = 28208, upload-time = "2026-10-05T15:52:07.158Z" },
+    { url = "https://files.pythonhosted.org/packages/36/38/5aedc32d09712783a5860628d36306ba73d3f66dac4cc8ca53d1c91974b0/ansys_common_mcp-0.4.0-py3-none-any.whl", hash = "sha256:c0b434f34fe0fb7712e90ca1a62527bd218fdda7ece8fec9a32cc25e54d198b5", size = 30524, upload-time = "2026-12-22T21:04:03.707Z" },
 ]
 
 [[package]]
@@ -1197,7 +1202,7 @@ wheels = [
 
 [[package]]
 name = "ansys-mechanical-core"
-version = "0.13.5"
+version = "0.14.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansys-api-mechanical" },
@@ -1213,9 +1218,9 @@ dependencies = [
     { name = "requests" },
     { name = "tqdm" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/99/68/ba081b8fd2ee7b04cc72a390c64cdc50101ff7984c24fa7002a52173bafe/ansys_mechanical_core-0.13.5.tar.gz", hash = "sha256:c55c9387217334d890fb61a05b8d6557449ecbbad32a3be4c7eb34bb345517dd", size = 108433, upload-time = "2026-10-26T17:09:52.38Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/87/79194aefee3c698784d95f01d2eea5f4c2aaea7853ac6d291c63eb0a0b94/ansys_mechanical_core-0.14.0.tar.gz", hash = "sha256:bf5e0c3be65134f690079281a937f739737470b079b9a6a0af95ddd3c96afd12", size = 111908, upload-time = "2026-12-22T18:02:47.808Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/23/11/c85f51994ec72c4afa2c2d5f8c2d4d042687867fdbe253649dcf6bbfbf9b/ansys_mechanical_core-0.13.5-py3-none-any.whl", hash = "sha256:fdc2d02c7f8c5ca1dd361a79bbd2b2f5abfe68b520dfd0f36ad155dbbe4356ed", size = 166183, upload-time = "2026-10-26T17:09:50.721Z" },
+    { url = "https://files.pythonhosted.org/packages/a6/e5/fb6ad46c9cc6e250e6fc1ddd52c5f1d5db8457a9c653430a329d5332812a/ansys_mechanical_core-0.14.0-py3-none-any.whl", hash = "sha256:a0d09d54b479e937838e17865508de7c9aca651eccad1aa7b34194d112a8c4f4", size = 172721, upload-time = "2026-12-22T18:02:46.276Z" },
 ]
 
 [[package]]
@@ -1600,8 +1605,8 @@ wheels = [
 
 [package.optional-dependencies]
 usd = [
-    { name = "pygltflib", marker = "python_full_version < '3.15'" },
-    { name = "usd-core", version = "25.11", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.14'" },
+    { name = "pygltflib" },
+    { name = "usd-core", version = "25.11", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version != '3.14.*'" },
     { name = "usd-core", version = "26.11", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.14.*'" },
 ]
 
@@ -2327,7 +2332,7 @@ resolution-markers = [
     "python_full_version < '3.13'",
 ]
 dependencies = [
-    { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
+    { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/58/01/1253e6698a07380cd31a736d248a3f2a50a7c88779a1813da27503cadc2a/contourpy-1.3.3.tar.gz", hash = "sha256:083e12155b210502d0bca491432bb04d56dc3432f95a979b429f2848c3dbe880", size = 13466174, upload-time = "2025-07-26T12:03:12.549Z" }
 wheels = [
@@ -2399,7 +2404,7 @@ resolution-markers = [
     "python_full_version == '3.13.*'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.13.*'" },
+    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.14'" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.14'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/83/5a/a55177dd22553a277388e8a1b3220e92de91bacb28356cdc73caa240121d/contourpy-1.4.0.tar.gz", hash = "sha256:20156f5a1ac4f8ce02656e39a61e82164a3d359796dc8026f75b062783d500e1", size = 13323726, upload-time = "2026-09-11T19:05:05.808Z" }
@@ -2558,7 +2563,7 @@ wheels = [
 
 [[package]]
 name = "cyclopts"
-version = "5.8.1"
+version = "5.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
@@ -2566,9 +2571,9 @@ dependencies = [
     { name = "rich" },
     { name = "rich-rst" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c1/b2/302560af7a43af5d402f210cf82ada86d8ea577ec825f694a8cdc2d007b2/cyclopts-5.8.1.tar.gz", hash = "sha256:7c53515e5e7b63f19c6b8aa41f62ac867d55eb1879892c1f25e817be5147733b", size = 268127, upload-time = "2026-12-18T21:30:07.619Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/de/37/37aea79f1beb9ad69f780b5f088d81b5bcfd3f3deb55269e67adb3e0c0cc/cyclopts-5.9.0.tar.gz", hash = "sha256:b356fb0133ed7a26286135b7799d4e0328bb141ce185059cbe64d773d07190a6", size = 274330, upload-time = "2026-12-23T02:04:40.604Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9d/dc/dd0cba31b9dd3e28321152bb5099ee33b3c45aded4ae10f4a8318b306ed7/cyclopts-5.8.1-py3-none-any.whl", hash = "sha256:04fc8b9c62d0972a484dda2c0d185fec7bc3130cc499e13384019ab4c705b402", size = 311163, upload-time = "2026-12-18T21:30:06.021Z" },
+    { url = "https://files.pythonhosted.org/packages/a2/0e/75ecb4581c45adcec138a5a7e34e39f71c400e002d0d2af01ba25aa77838/cyclopts-5.9.0-py3-none-any.whl", hash = "sha256:93ffd06566f431fa1bb2b7f1f67f2cc9177b3f41878aa03c857696324acf0a3f", size = 317913, upload-time = "2026-12-23T02:04:39.227Z" },
 ]
 
 [[package]]
@@ -3695,11 +3700,11 @@ wheels = [
 
 [[package]]
 name = "jsonpointer"
-version = "3.12"
+version = "3.13"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/46/cb/2c3112a061a718d93866c2555dad1e9d53865e4703d0f3be550d252b277b/jsonpointer-3.12.tar.gz", hash = "sha256:7a3dcc11b64053eaa9c549e85e413f8d40a075215f793a331bed9182a14251ae", size = 23217, upload-time = "2026-11-11T09:34:22.894Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/db/9c/b1914e246ab90ff7eee219784af6251debfa22afd154178f914943aa698a/jsonpointer-3.13.tar.gz", hash = "sha256:55582f38c602adab3fb6866643d5aa60c5744c716f1aec98f943f3d5bccebf20", size = 24025, upload-time = "2026-12-23T09:15:40.26Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/72/07/3c953fceee478798f6bdf7b39e0da0793f437e8b5f9e9e1360fba32fb25c/jsonpointer-3.12-py3-none-any.whl", hash = "sha256:89f391335ee2719ae72149e1bf30a4d4c7c5d92f15a3f53faa8d20cc7c6c7f19", size = 10562, upload-time = "2026-11-11T09:34:21.711Z" },
+    { url = "https://files.pythonhosted.org/packages/da/ff/e7a00ac6c2b2d9dbbe6726e3fa8ceedb3c06a6a02eb2861f920bf6258651/jsonpointer-3.13-py3-none-any.whl", hash = "sha256:692647a7b826f64d834c113338178b1f30517ca186f1bc784dbdb69c81d0ad52", size = 10686, upload-time = "2026-12-23T09:15:39.273Z" },
 ]
 
 [[package]]
@@ -4395,7 +4400,7 @@ wheels = [
 
 [[package]]
 name = "mcp"
-version = "2.4.0"
+version = "2.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -4413,22 +4418,22 @@ dependencies = [
     { name = "typing-inspection" },
     { name = "uvicorn", marker = "sys_platform != 'emscripten'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/41/05/35f6937746fb272bafd1b0b2cabf497babadfec71c3e6bbbff812aa387a0/mcp-2.4.0.tar.gz", hash = "sha256:d34b032a711ba9228d8e313bdb5d3c47faaeee5e8af0a837e232e6aeb8e126bf", size = 5013946, upload-time = "2026-12-18T23:43:55.919Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b4/15/6cf6ac2bd3132052f1339f366a5684940083a291834ce973bd6cead7c083/mcp-2.4.1.tar.gz", hash = "sha256:9617ceb4193b1f6600c38749a71a5ec707fbc1201f8ae5bff2d951252eb5030d", size = 5019459, upload-time = "2026-12-23T00:59:14.592Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/46/42/90d1c636f34f05596c35acbc32065f0858de7d4aa266a73c4048e15fbff3/mcp-2.4.0-py3-none-any.whl", hash = "sha256:17eaeb940d1f8e379b9fd18af621f33cfcafc6928a17b28bfe51285c58565875", size = 513392, upload-time = "2026-12-18T23:43:52.174Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/76/065b985741857b145f8b3bec92548f39ae1781d52f58e21c583c5a34ca46/mcp-2.4.1-py3-none-any.whl", hash = "sha256:172d0b4eca9ec477363d66482792d4f94fffed40d63983403bf4ed9d179f0681", size = 515883, upload-time = "2026-12-23T00:59:11.54Z" },
 ]
 
 [[package]]
 name = "mcp-types"
-version = "2.4.0"
+version = "2.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f1/25/ece32408c8088058c25293bf89f440b94365a235cff0fd826470eaad782d/mcp_types-2.4.0.tar.gz", hash = "sha256:e4894e2cdea74d676929e7a79d18f48651d4d550be9ef2a4f56287493f8aad53", size = 66561, upload-time = "2026-12-18T23:43:58.551Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7b/c6/7826eabde68c0a74093477d0f07d81b418ceaa49812a5e19d8745c017af9/mcp_types-2.4.1.tar.gz", hash = "sha256:330e190ecf6bf41386cf101fd275545f68479887c2c44d622658d749b367295a", size = 66594, upload-time = "2026-12-23T00:59:16.183Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b5/05/be50b2e8ee105ed4b414db224b3c27dff371275c4f8c403def8ddefb7b40/mcp_types-2.4.0-py3-none-any.whl", hash = "sha256:d1506a9032d6f94fb3b7adaf00cd63315e7c73e7c19a43bbb1f22634daf48c7d", size = 69805, upload-time = "2026-12-18T23:43:53.91Z" },
+    { url = "https://files.pythonhosted.org/packages/ed/d4/f2a4bf200fc0511a73e198e621ff197f4a851df90f4b9bc1d4afa5beb6ae/mcp_types-2.4.1-py3-none-any.whl", hash = "sha256:7de6ba58ee5448a5609e7b78781c84bea90d6dbf624eaee0f62ff1adc8be8f3a", size = 69836, upload-time = "2026-12-23T00:59:13.373Z" },
 ]
 
 [[package]]
@@ -5889,8 +5894,8 @@ requires-dist = [
     { name = "ansys-cfx-mcp", marker = "extra == 'all'", specifier = "==0.2.0" },
     { name = "ansys-cfx-mcp", marker = "extra == 'mcp'", specifier = "==0.2.0" },
     { name = "ansys-chemkin-core", specifier = "==0.3.0" },
-    { name = "ansys-common-mcp", marker = "extra == 'all'", specifier = "==0.3.6" },
-    { name = "ansys-common-mcp", marker = "extra == 'mcp'", specifier = "==0.3.6" },
+    { name = "ansys-common-mcp", marker = "extra == 'all'", specifier = "==0.4.0" },
+    { name = "ansys-common-mcp", marker = "extra == 'mcp'", specifier = "==0.4.0" },
     { name = "ansys-conceptev-core", specifier = "==0.12.1" },
     { name = "ansys-dpf-composites", specifier = "==0.8.0" },
     { name = "ansys-dpf-core", specifier = "==0.16.3" },
@@ -5921,7 +5926,7 @@ requires-dist = [
     { name = "ansys-materials-manager", marker = "extra == 'all'", specifier = "==0.4.0" },
     { name = "ansys-materials-manager", marker = "extra == 'tools'", specifier = "==0.4.0" },
     { name = "ansys-math-core", specifier = "==0.2.5" },
-    { name = "ansys-mechanical-core", specifier = "==0.13.5" },
+    { name = "ansys-mechanical-core", specifier = "==0.14.0" },
     { name = "ansys-mechanical-mcp", marker = "extra == 'all'", specifier = "==0.3.1" },
     { name = "ansys-mechanical-mcp", marker = "extra == 'mcp'", specifier = "==0.3.1" },
     { name = "ansys-meshing-prime", specifier = "==0.11.1" },
@@ -6258,11 +6263,11 @@ wheels = [
 
 [[package]]
 name = "pygments"
-version = "2.21.0"
+version = "2.21.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz", hash = "sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c", size = 5005329, upload-time = "2026-08-17T08:02:48.824Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz", hash = "sha256:53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d", size = 5025033, upload-time = "2026-12-22T15:22:01.358Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl", hash = "sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9", size = 1250147, upload-time = "2026-08-17T08:02:44.912Z" },
+    { url = "https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl", hash = "sha256:25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6", size = 1256096, upload-time = "2026-12-22T15:21:59.604Z" },
 ]
 
 [[package]]
@@ -7092,7 +7097,7 @@ resolution-markers = [
     "python_full_version < '3.13'",
 ]
 dependencies = [
-    { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
+    { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/7a/97/5a3609c4f8d58b039179648e62dd220f89864f56f7357f5d4f45c29eb2cc/scipy-1.17.1.tar.gz", hash = "sha256:95d8e012d8cb8816c226aef832200b1d45109ed4464303e997c5b13122b297c0", size = 30573822, upload-time = "2026-02-23T00:26:24.851Z" }
 wheels = [
@@ -7159,7 +7164,7 @@ resolution-markers = [
     "python_full_version == '3.13.*'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.13.*'" },
+    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.14'" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.14'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/7e/74/66de6258867beb2ef08f35f9f2ac017a52cacd5081714d239ff1a442d458/scipy-1.18.1.tar.gz", hash = "sha256:52c4b7422442aba924d03ad4019852b08a92e64ea187b933135687bfe2747307", size = 30781235, upload-time = "2026-08-21T23:28:50.599Z" }
@@ -7328,23 +7333,23 @@ resolution-markers = [
     "python_full_version < '3.13'",
 ]
 dependencies = [
-    { name = "alabaster", marker = "python_full_version < '3.13'" },
-    { name = "babel", marker = "python_full_version < '3.13'" },
-    { name = "colorama", marker = "python_full_version < '3.13' and sys_platform == 'win32'" },
-    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
-    { name = "imagesize", marker = "python_full_version < '3.13'" },
-    { name = "jinja2", marker = "python_full_version < '3.13'" },
-    { name = "packaging", marker = "python_full_version < '3.13'" },
-    { name = "pygments", marker = "python_full_version < '3.13'" },
-    { name = "requests", marker = "python_full_version < '3.13'" },
-    { name = "roman-numerals", marker = "python_full_version < '3.13'" },
-    { name = "snowballstemmer", marker = "python_full_version < '3.13'" },
-    { name = "sphinxcontrib-applehelp", marker = "python_full_version < '3.13'" },
-    { name = "sphinxcontrib-devhelp", marker = "python_full_version < '3.13'" },
-    { name = "sphinxcontrib-htmlhelp", marker = "python_full_version < '3.13'" },
-    { name = "sphinxcontrib-jsmath", marker = "python_full_version < '3.13'" },
-    { name = "sphinxcontrib-qthelp", marker = "python_full_version < '3.13'" },
-    { name = "sphinxcontrib-serializinghtml", marker = "python_full_version < '3.13'" },
+    { name = "alabaster" },
+    { name = "babel" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "docutils", version = "0.22.4", source = { registry = "https://pypi.org/simple" } },
+    { name = "imagesize" },
+    { name = "jinja2" },
+    { name = "packaging" },
+    { name = "pygments" },
+    { name = "requests" },
+    { name = "roman-numerals" },
+    { name = "snowballstemmer" },
+    { name = "sphinxcontrib-applehelp" },
+    { name = "sphinxcontrib-devhelp" },
+    { name = "sphinxcontrib-htmlhelp" },
+    { name = "sphinxcontrib-jsmath" },
+    { name = "sphinxcontrib-qthelp" },
+    { name = "sphinxcontrib-serializinghtml" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/fc/73/567727fc8c8d85bc3adc88a246e12937cfda8d565cf1d80e85bceaa61fe5/sphinx-9.1.1.tar.gz", hash = "sha256:48b627f02908f22c601b3ba9c7b17265b4f315dd05c8bc64cd4da41183f44fbc", size = 8725638, upload-time = "2026-10-20T00:41:13.96Z" }
 wheels = [
@@ -7362,23 +7367,23 @@ resolution-markers = [
     "python_full_version == '3.13.*'",
 ]
 dependencies = [
-    { name = "alabaster", marker = "python_full_version >= '3.13'" },
-    { name = "babel", marker = "python_full_version >= '3.13'" },
-    { name = "colorama", marker = "python_full_version >= '3.13' and sys_platform == 'win32'" },
-    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
-    { name = "imagesize", marker = "python_full_version >= '3.13'" },
-    { name = "jinja2", marker = "python_full_version >= '3.13'" },
-    { name = "packaging", marker = "python_full_version >= '3.13'" },
-    { name = "pygments", marker = "python_full_version >= '3.13'" },
-    { name = "requests", marker = "python_full_version >= '3.13'" },
-    { name = "roman-numerals", marker = "python_full_version >= '3.13'" },
-    { name = "snowballstemmer", marker = "python_full_version >= '3.13'" },
-    { name = "sphinxcontrib-applehelp", marker = "python_full_version >= '3.13'" },
-    { name = "sphinxcontrib-devhelp", marker = "python_full_version >= '3.13'" },
-    { name = "sphinxcontrib-htmlhelp", marker = "python_full_version >= '3.13'" },
-    { name = "sphinxcontrib-jsmath", marker = "python_full_version >= '3.13'" },
-    { name = "sphinxcontrib-qthelp", marker = "python_full_version >= '3.13'" },
-    { name = "sphinxcontrib-serializinghtml", marker = "python_full_version >= '3.13'" },
+    { name = "alabaster" },
+    { name = "babel" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "docutils", version = "0.23", source = { registry = "https://pypi.org/simple" } },
+    { name = "imagesize" },
+    { name = "jinja2" },
+    { name = "packaging" },
+    { name = "pygments" },
+    { name = "requests" },
+    { name = "roman-numerals" },
+    { name = "snowballstemmer" },
+    { name = "sphinxcontrib-applehelp" },
+    { name = "sphinxcontrib-devhelp" },
+    { name = "sphinxcontrib-htmlhelp" },
+    { name = "sphinxcontrib-jsmath" },
+    { name = "sphinxcontrib-qthelp" },
+    { name = "sphinxcontrib-serializinghtml" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/64/d4/413466f0be8b1cb0e3e43893a148b96d7462d0923d82b4166b21afc5f30c/sphinx-9.2.0.tar.gz", hash = "sha256:90470459f3cab15d9dfed146c71cf77694b0445df17b2e0e69059cb9f7fc9ee4", size = 8782438, upload-time = "2026-10-21T00:05:15.019Z" }
 wheels = [
@@ -7875,25 +7880,26 @@ wheels = [
 
 [[package]]
 name = "trame-common"
-version = "1.3.1"
+version = "1.3.2"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/4c/fb/3e55c039199428cabae155e510e17dc885d4f51c9673eae7500598a3e42a/trame_common-1.3.1.tar.gz", hash = "sha256:0059058414c870fee596ab5511746290c133fa13df2d6edead64c8e8124f7cb6", size = 31107, upload-time = "2026-12-02T16:16:20.014Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/43/69/940d399ce4113d021a994d16a0045ac4e62b578f65df9af97aae2ba7e656/trame_common-1.3.2.tar.gz", hash = "sha256:f1a528204569d3a7996c6a3efeb4fe3893eb059e285e74fc9b0fc913ca92bddb", size = 31430, upload-time = "2026-12-16T17:58:49.72Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b8/eb/0773c5aa4e35be3c4a7cc003809115bc147eeb952ca986bdaeeee6a8dda3/trame_common-1.3.1-py3-none-any.whl", hash = "sha256:a7fd1e9907e8ead7871df9c5c109e223d0b80e180e965bb87e19e5955a3b93e0", size = 36417, upload-time = "2026-12-02T16:16:19.001Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/5a/fa413a730b263485284954d4bc4e68d27a95015a2a1748ef888c709f0baa/trame_common-1.3.2-py3-none-any.whl", hash = "sha256:8459f68a35bf9e9c2e6533ff6c3074ed96647ab1af91400c6303650c5c38d321", size = 36750, upload-time = "2026-12-16T17:58:48.578Z" },
 ]
 
 [[package]]
 name = "trame-dataclass"
-version = "2.2.2"
+version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "loguru" },
     { name = "trame-client" },
+    { name = "trame-common" },
     { name = "typing-extensions", marker = "python_full_version == '3.13.*'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/05/6b/ba44b13f09663df7e76865e4d829d435a80062fb926d98c059b5ef5f1b19/trame_dataclass-2.2.2.tar.gz", hash = "sha256:71a4887fa0f46147a661079f8d2b4e5cd80d68c752fe8afe8ba5332381a4fb99", size = 27160, upload-time = "2026-10-16T17:45:31.133Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/70/3ae125cbcc1b0defa09854237c196e0e96a6593d84fdbedce7b2f3dcb9eb/trame_dataclass-2.3.0.tar.gz", hash = "sha256:3dc913318c14bb32179602cab28e14d442f17a56183cc2046dc1024109db7bf0", size = 32167, upload-time = "2026-12-17T18:18:41.787Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/15/90/83eab5f5009ce36b35c2b963901725f7ad0b1368924dda08e915cc3a5587/trame_dataclass-2.2.2-py3-none-any.whl", hash = "sha256:528e45564d2f5c9f52bd299124371986ca92593365476abd42fc55b557d3183d", size = 35779, upload-time = "2026-10-16T17:45:29.51Z" },
+    { url = "https://files.pythonhosted.org/packages/13/e7/526d9373c9cbd9c5506fe45e8f72db930f67a16bb275beb555c89e9109e3/trame_dataclass-2.3.0-py3-none-any.whl", hash = "sha256:e181f6c050eec0be724b436a862190aeca2d18ab520a69511ab329805df3bcd0", size = 39891, upload-time = "2026-12-17T18:18:40.242Z" },
 ]
 
 [[package]]
@@ -8017,7 +8023,7 @@ resolution-markers = [
     "python_full_version < '3.13'",
 ]
 dependencies = [
-    { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
+    { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" } },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/4a/48/be4f992f75aacc805442d28e2a237e085bc54dc88fc57fc13736a5c24bbe/transformations-2026.1.18.tar.gz", hash = "sha256:d7bdb5f7753b520facb42df6b21c6756126dd89a90700867a9162bebc6095c73", size = 48524, upload-time = "2026-01-17T22:50:25.789Z" }
 wheels = [
@@ -8062,7 +8068,7 @@ resolution-markers = [
     "python_full_version == '3.13.*'",
 ]
 dependencies = [
-    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.13.*'" },
+    { name = "numpy", version = "2.2.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.14'" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.14'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e6/b0/f508b97048fc67d7b6ccf9b08fa885b59da0e5013e89aa3a3054aa484fcd/transformations-2026.8.8.tar.gz", hash = "sha256:3cee34be6fbd53ef8767951ee783f61567a6eb7603cec99e97beb29211f58d40", size = 49798, upload-time = "2026-08-09T20:33:06.319Z" }
@@ -8168,11 +8174,11 @@ wheels = [
 
 [[package]]
 name = "types-pytz"
-version = "2026.6.0.20261217"
+version = "2026.6.0.20261223"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/97/ee/06e5f37e12e48f38479cc22a228b7e1af7563d83685005b850fc70f4101d/types_pytz-2026.6.0.20261217.tar.gz", hash = "sha256:09ae2f3948cc65f6d521847441df455e4eaaaa3fcb56b7c7e858a53f19c302f1", size = 11372, upload-time = "2026-12-17T07:52:36.223Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/91/1b/5601a166252a2ec6929747ebedf50781ec660f861a3592f0a431290f5213/types_pytz-2026.6.0.20261223.tar.gz", hash = "sha256:63c6ae3eb5231fdad5864c241a62fd7925c9d99fdaf44d95a0a7820efe413425", size = 11452, upload-time = "2026-12-23T07:58:55.9Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ad/6b/db9304bd984f9da9368d700213afe91c704c7265af7f491048da6c7d7c22/types_pytz-2026.6.0.20261217-py3-none-any.whl", hash = "sha256:42a6e7e34a2a3ba4b2666307dd28ca128caade5a7aedf892365ca43a6dc717ca", size = 10163, upload-time = "2026-12-17T07:52:35.536Z" },
+    { url = "https://files.pythonhosted.org/packages/4d/45/573046c47c2e70a50139642f116280b641371f6b4198f4d0468d0565726f/types_pytz-2026.6.0.20261223-py3-none-any.whl", hash = "sha256:2b68afe1108721cd81028940dd5df7899f3a00f8dfd74014abac08248e23c940", size = 10217, upload-time = "2026-12-23T07:58:55.19Z" },
 ]
 
 [[package]]

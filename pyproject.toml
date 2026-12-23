@@ -43,7 +43,7 @@ dependencies = [
     "ansys-lumerical-core==0.5.0",
     "ansys-mapdl-core==0.74.1",
     "ansys-math-core==0.2.5",
-    "ansys-mechanical-core==0.13.5",
+    "ansys-mechanical-core==0.14.0",
     "ansys-meshing-prime==0.11.1",
     "ansys-modelcenter-workflow==0.1.4",
     "ansys-motorcad-core==0.9.1",
@@ -80,7 +80,7 @@ tools = [
 mcp = [
     "ansys-aedt-mcp==0.6.3",
     "ansys-cfx-mcp==0.2.0",
-    "ansys-common-mcp==0.3.6",
+    "ansys-common-mcp==0.4.0",
     "ansys-hps-mcp==0.1.0",
     "ansys-fluent-mcp==0.11.0",
     "ansys-geometry-mcp==0.1.0",
@@ -95,7 +95,7 @@ all = [
     "ansys-fluent-visualization==0.30.0",
     # TOOLS
     "ansys-materials-manager==0.4.0",
-    "ansys-common-mcp==0.3.6",
+    "ansys-common-mcp==0.4.0",
     "ansys-tools-common==0.5.4",
     "ansys-tools-filetransfer==0.2.2",
     "ansys-tools-visualization-interface==0.14.2",
