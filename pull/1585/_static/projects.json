@@ -22,7 +22,7 @@
                 "api": "https://fluent.docs.pyansys.com/version/stable/api/api_contents.html"
             },
             "mcp_available": true,
-            "github_stars": 578
+            "github_stars": 580
         },
         "PyMAPDL": {
             "name": "PyMAPDL",
@@ -44,7 +44,7 @@
                 "api": "https://mapdl.docs.pyansys.com/version/stable/api/index.html"
             },
             "mcp_available": true,
-            "github_stars": 541
+            "github_stars": 542
         },
         "PyAEDT": {
             "name": "PyAEDT",
@@ -88,7 +88,7 @@
                 "api": "https://mechanical.docs.pyansys.com/version/stable/api/index.html"
             },
             "mcp_available": true,
-            "github_stars": 113
+            "github_stars": 114
         },
         "PyAnsys Geometry": {
             "name": "PyAnsys Geometry",
@@ -110,7 +110,7 @@
                 "api": "https://geometry.docs.pyansys.com/version/stable/api/index.html"
             },
             "mcp_available": true,
-            "github_stars": 107
+            "github_stars": 108
         },
         "PyDPF - Core": {
             "name": "PyDPF - Core",
@@ -326,7 +326,7 @@
                 "api": "https://prime.docs.pyansys.com/version/stable/api/index.html"
             },
             "mcp_available": false,
-            "github_stars": 37
+            "github_stars": 38
         },
         "PyMotorCAD": {
             "name": "PyMotorCAD",
@@ -404,7 +404,7 @@
                 "base": "https://pyansys-common-mcp.docs.pyansys.com/version/stable/index.html"
             },
             "mcp_available": false,
-            "github_stars": 29
+            "github_stars": 30
         },
         "PyOptislang": {
             "name": "PyOptislang",
