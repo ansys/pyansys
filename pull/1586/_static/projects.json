@@ -66,7 +66,7 @@
                 "api": "https://aedt.docs.pyansys.com/version/stable/API/index.html"
             },
             "mcp_available": true,
-            "github_stars": 446
+            "github_stars": 447
         },
         "PyMechanical": {
             "name": "PyMechanical",
@@ -88,7 +88,7 @@
                 "api": "https://mechanical.docs.pyansys.com/version/stable/api/index.html"
             },
             "mcp_available": true,
-            "github_stars": 114
+            "github_stars": 115
         },
         "PyAnsys Geometry": {
             "name": "PyAnsys Geometry",
