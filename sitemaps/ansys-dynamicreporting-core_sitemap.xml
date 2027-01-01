@@ -3,21 +3,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dynamicreporting.docs.pyansys.com/</loc>
-    <lastmod>2026-12-27T23:15:26+00:00</lastmod>
+    <lastmod>2026-12-31T23:15:20+00:00</lastmod>
   </url>
   <url>
     <loc>https://dynamicreporting.docs.pyansys.com/version/stable/lowlevelapi/TemplateObjects.html</loc>
   </url>
   <url>
-    <loc>https://dynamicreporting.docs.pyansys.com/version/stable/_autosummary/ansys.dynamicreporting.core.serverless.adr.ADR.html</loc>
+    <loc>https://dynamicreporting.docs.pyansys.com/version/stable/_autosummary/ansys.dynamicreporting.core.Item.html</loc>
   </url>
   <url>
-    <loc>https://dynamicreporting.docs.pyansys.com/version/stable/_autosummary/ansys.dynamicreporting.core.Item.html</loc>
+    <loc>https://dynamicreporting.docs.pyansys.com/version/stable/_autosummary/ansys.dynamicreporting.core.serverless.item.Table.html</loc>
   </url>
   <url>
     <loc>https://dynamicreporting.docs.pyansys.com/version/stable/_autosummary/ansys.dynamicreporting.core.serverless.template.Template.html</loc>
   </url>
   <url>
-    <loc>https://dynamicreporting.docs.pyansys.com/version/stable/_autosummary/ansys.dynamicreporting.core.serverless.item.Table.html</loc>
+    <loc>https://dynamicreporting.docs.pyansys.com/version/stable/_autosummary/ansys.dynamicreporting.core.serverless.adr.ADR.html</loc>
   </url>
 </urlset>
