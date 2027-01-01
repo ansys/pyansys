@@ -44,7 +44,7 @@
                 "api": "https://mapdl.docs.pyansys.com/version/stable/api/index.html"
             },
             "mcp_available": true,
-            "github_stars": 542
+            "github_stars": 543
         },
         "PyAEDT": {
             "name": "PyAEDT",
@@ -66,7 +66,7 @@
                 "api": "https://aedt.docs.pyansys.com/version/stable/API/index.html"
             },
             "mcp_available": true,
-            "github_stars": 447
+            "github_stars": 448
         },
         "PyMechanical": {
             "name": "PyMechanical",
@@ -404,7 +404,7 @@
                 "base": "https://pyansys-common-mcp.docs.pyansys.com/version/stable/index.html"
             },
             "mcp_available": false,
-            "github_stars": 30
+            "github_stars": 31
         },
         "PyOptislang": {
             "name": "PyOptislang",
